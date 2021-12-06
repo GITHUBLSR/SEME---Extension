@@ -1,0 +1,31 @@
+## --- AL gitignore ---
+## Ignores generated binary files and 
+## temporary files from Visual Studio and Visual Studio code
+
+## Ignoring launch.json's -> will be created (hardcoded per extension)
+## in pipeline when creating environment
+
+# Binary files
+!appfiles/*.app
+appfiles/Microsoft*
+
+rad.json
+# Temp files
+.snapshots/
+#.vscode/
+
+# Others
+~$*
+*~
+
+**/rad.json
+launch.json
+extensionsPermissionSet.xml
+
+
+# settings.json
+# ruleset.json
+.vscode/.alcache/*.json
+.vscode/rad*
+.vscode/rad.json
+.alpackages/*.app

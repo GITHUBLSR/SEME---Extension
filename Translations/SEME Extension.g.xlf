@@ -1,0 +1,1884 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="SEME Extension">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3103449556 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analysis View Budget Buffer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table GOT Analysis View Bud Buffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3103449556 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table GOT Analysis View Bud Buffer - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3103449556 - Field 2965272548 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table GOT Analysis View Bud Buffer - Field Project Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3905494597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table GOT Job Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3905494597 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table GOT Job Type - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3905494597 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table GOT Job Type - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 976773265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Activities</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 976773265 - Control 3860314472 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approvals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Control Approvals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 976773265 - Control 4091980406 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies request for certain documents, cards, or journal lines that your approver must approve before you can proceed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Control RequestsSentforApproval - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 976773265 - Control 3664314498 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies request for certain documents, cards, or journal lines that you must approve for other users before they can proceed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Control RequeststoApprove - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1045489346 - Control 739346273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Group</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Ledger Entry WS - Control Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Role Center</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 1971737021 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Assembly Orders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action AssemblyOrders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 356442104 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finished Production Orders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action FinishedProductionOrders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 1554554962 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Items</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action Items - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 1611769911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Purchase Receipts</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action PostedPurchaseReceipts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 2079742947 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Shipment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action PostedSalesShipment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 4034672467 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Invoices</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action PurchaseInvoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 2827062946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Orders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action PurchaseOrders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 3196766109 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Released Production Orders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action ReleasedProductionOrders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 2728404382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Invoices</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action SalesInvoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 1159415319 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Orders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action SalesOrders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 4121600304 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item &amp;Journal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action ItemJournal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 3538210097 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Navi&amp;gate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action Navigate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 3761112499 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phys. Inventory Journal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action PhysInventoryJournal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3797991469 - Action 4174443211 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Requisition Worksheets</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Repur Role Center - Action RequisitionWorksheets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Role Center</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 783370822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Purchase Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PurchaseInvoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4275230785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Credit &amp;Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action SalesCreditMemo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2774076803 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales &amp;Fin. Charge Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action SalesFinChargeMemo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 927944371 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales &amp;Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action SalesInvoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1113328986 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales &amp;Reminder</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action SalesReminder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1576679897 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Collect and make payments, prepare statements, and manage reminders.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action embedding - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4020075288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Accounts</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action BankAccounts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 361439946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budgets</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Budgets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1690647457 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cash Receipt Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action CashReceiptJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2764867601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Chart of Accounts</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action ChartofAccounts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3606140129 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customers</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Customers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 897432251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action CustomersBalance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3421975368 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action GeneralJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1081232748 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PaymentJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4034672467 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Invoices</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PurchaseInvoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2728404382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Invoices</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action SalesInvoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2816414919 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Statements</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VATStatements - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 713531721 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendors</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Vendors - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 78809155 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VendorsBalance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1491494629 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment on Hold</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VendorsPaymentonHold - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3848542140 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Schedule Names</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AccountScheduleNames - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3942387755 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analysis &amp;Views</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action1100566013 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2666994521 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Schedules</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action1100566015 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 942505665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Adjust E&amp;xchange Rates</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AdjustExchangeRates - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3160770798 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analysis by &amp;Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AnalysisbyDimensions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 45749869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>B&amp;ank Account Reconciliations</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action BankAccountReconciliations - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1561677396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calc. and Pos&amp;t VAT Settlement</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action CalcandPostVATSettlement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4113372704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cash Re&amp;ceipt Journal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action CashReceiptJournal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3538210097 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Navi&amp;gate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Navigate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3961762325 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment &amp;Journal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PaymentJournal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 109454705 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Reconciliation Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PaymentReconciliationJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2899087397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Registration</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PaymentRegistration - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 483889155 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Administration</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Separator84 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2973329650 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Tasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3905463840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A&amp;ccount Schedule</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AccountSchedule - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2271883050 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Account Schedule</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action1100566027 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3079450632 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Fiscal Year Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action46 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2441754015 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance C&amp;omp. . Prev. Year</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action47 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 485851153 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Aged Accou&amp;nts Payable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AgedAccountsPayable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1479647851 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Aged Accounts Receivable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AgedAccountsReceivable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1139228411 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance Comp. - Prev. Y&amp;ear</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action BalanceCompPrevYear - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1316561443 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance sheet</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Balancesheet - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2652381429 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Bank Detail Trial Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action BankDetailTrialBalance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4030203231 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bu&amp;dget</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Budget - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3937697945 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Closing Trial Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action ClosingTrialBalance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3428774448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EC &amp;Sales List</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action ECSalesList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1788614669 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Fiscal Year Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action FiscalYearBalance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2415744313 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;G/L Trial Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action GLTrialBalance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4194292882 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Income statement</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Incomestatement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1292503945 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reconcile Cust. and &amp;Vend. Accs</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action ReconcileCustandVendAccs - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 865954323 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Trial Bala&amp;nce/Budget</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action TrialBalanceBudget - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2439188038 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Trial Balance by &amp;Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action TrialBalancebyPeriod - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1098126209 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT E&amp;xceptions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VATExceptions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4093993655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Reg&amp;istration No. Check</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VATRegistrationNoCheck - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2946106874 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT State&amp;ment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VATStatement - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3886324601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT - VIES Declaration Dis&amp;k</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VATVIESDeclarationDisk - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2999667785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT - VI&amp;ES Declaration Tax Auth</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action VATVIESDeclarationTaxAuth - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1569466922 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Administration</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Administration - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4220070561 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accounting Periods</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AccountingPeriods - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2452835233 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Schedules</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AccountSchedules - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2901188496 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analysis Views</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AnalysisViews - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3904286114 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Automatic Acc list</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AutomaticAcclist - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2994153469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Account Posting Groups</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action BankAccountPostingGroups - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4081634891 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currencies</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Currencies - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2173385693 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View or edit dimensions, such as area, project, or department, that you can assign to sales and purchase documents to distribute costs and analyze transaction history.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Dimensions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2173385693 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Dimensions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1833901164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number Series</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action NumberSeries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1464838095 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action FixedAssets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3101858065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurring General Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action &lt;Action3&gt; - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 681560359 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Fixed Assets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4056200544 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets G/L Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action FixedAssetsGLJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 209081369 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action FixedAssetsJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 4168186986 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets Reclass. Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action FixedAssetsReclassJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1735913237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Main Asset</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Main Asset - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1517845655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurring Fixed Asset Journals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action RecurringFixedAssetJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2964068346 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tenant List</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action TenantList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3053737007 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View posted invoices and credit memos, and analyze G/L registers.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PostedDocuments - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3053737007 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Documents</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PostedDocuments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 2726139539 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Registers</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action GLRegisters - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3479817075 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Issued Fi. Charge Memos</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action IssuedFiChargeMemos - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1889264220 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Issued Reminders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action IssuedReminders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1600750722 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Purchase Credit Memos</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PostedPurchaseCreditMemos - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 1592251668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Purchase Invoices</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PostedPurchaseInvoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 3662461463 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Credit Memos</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PostedSalesCreditMemos - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 316855271 - Action 161046261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Sales Invoices</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action PostedSalesInvoices - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3040031088 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Bank Account</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Vendor Bank Acc. FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2787078245 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change Archive</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT WF Record Change FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2787078245 - Control 4157479950 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field Caption</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT WF Record Change FactBox - Control &lt;FCaption&gt; - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add Resource Capacity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The starting date is later than the ending date.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must select a work-hour template.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must fill in the Starting Date field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must fill in the Ending Date field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to change the capacity for resources?</source>
+          <note from="Developer" annotates="general" priority="2">Do you want to change the capacity for NO No.?</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text004</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The capacity for %1 days was changed successfully.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The capacity for %1 day was changed successfully.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The capacity change was unsuccessful.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - NamedType Text008</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 845401037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ending Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control EndDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 2850047899 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Friday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Friday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 3612571044 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Monday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Monday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 3693365919 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Saturday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Saturday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 3605153064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Starting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control StartDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 2643887984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sunday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Sunday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 2259593336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Thursday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Thursday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 4237472533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tuesday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Tuesday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 2039729766 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wednesday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control Wednesday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 79295026 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Week Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control WeekTotal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 979874677 - Control 90686880 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Work-Hour Template</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Add Resource Capacity - Control WorkTemplateCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Acc. - Detail Trial Bal.2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 1581304311" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType BankAccBalanceCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 3241057237" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance (LCY)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType BankAccBalanceLCYCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 410060933" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Acc. - Detail Trial Bal.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType BankAccDetailTrialBalCapLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 786048535" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType BankAccLedgPostingDateCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 4036938315" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType ContinuedCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 684809554" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType CurrReportPageNoCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 3698518510" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exchange Factor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType ExchangeFactorCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 903051421" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType OpenFormatCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 3562743174" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This report also includes bank accounts that only have balances.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType RepInclBankAcchavingBalLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Period: %1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - ReportLabel 3430969852" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency Factor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - ReportLabel CurrencyFactorLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 1108204736 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies IF you do not want the report to include entries for bank accounts that have a balance but do not have a net change during the selected time period.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control ExcludeBalanceOnly - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 1108204736 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exclude Bank Accs. That Have a Balance Only</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control ExcludeBalanceOnly - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 2536010183 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies IF you want to print each bank account on a separate page.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control PrintOnlyOnePerPage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 2536010183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per Bank Account</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control PrintOnlyOnePerPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 2521269985 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies IF you want to include reversed entries in the report.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control PrintReversedEntries - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1397046778 - Control 2521269985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include Reversed Entries</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - Control PrintReversedEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Combined Def. Summary by G/L</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 1947827686" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType AccountNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 2106719638" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amt. Recognized</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType AmtRecognizedLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 826499543" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance as of: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType BalanceAsOfDateCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 1653612302" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This also includes general ledger accounts that only have a balance.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType BalanceCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 3889422929" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blanket Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType BlanketOrderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 152529119" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType CreditMemoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 2486251868" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType CustomerCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 1972803457" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deferral Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType DeferralSummarySalesCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 1041427149" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType DocumentCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 4271586908" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType GLBalCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 2813721509" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType InvoiceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 1210317888" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType OrderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 650077689" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType PageCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 2716332507" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This report also includes closing entries within the period.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType PeriodCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 433334888" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Credit Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType PostedCreditMemoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 4113635526" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType PostedInvoiceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 2072732303" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Return Receipt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType PostedReturnReceiptLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 1529251892" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quote</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType QuoteLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 185244259" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Amt. Deferred</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType RemAmtDefCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 762371706" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Return Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType ReturnOrderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 2531235046" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType ShipmentLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - NamedType 419226280" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amt. Deferred</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - NamedType TotAmtDefCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 1249683448" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel AcctNameCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 1737998324" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deferral Account</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DeferralAccountCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 1659592698" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DeferralNameCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 3922834132" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DeferralNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 515787215" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deferral Start Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DefStartDateCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 567180089" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DescCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 4204010505" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DocNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 2557470290" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel DocTypeCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 326179949" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel EntryNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 2350941416" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grand Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel GrandTotal</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 96660179" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel LineDescCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 3049499483" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel LineNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 3663131780" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel LineTypeCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 3969034492" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Periods</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel NoOfPeriodsCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 2020178030" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel PostingDateCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - ReportLabel 245426702" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - ReportLabel Total</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - Control 267275675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance as of:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - Control BalanceAsOfDateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3699011644 - Control 405025560 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Def. Summary G/L - Control NewPageperCustomer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Combined Deferral Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 1947827686" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType AccountNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 2106719638" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amt. Recognized</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType AmtRecognizedLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 826499543" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance as of: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType BalanceAsOfDateCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 1653612302" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This also includes general ledger accounts that only have a balance.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType BalanceCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 3889422929" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blanket Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType BlanketOrderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 152529119" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType CreditMemoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 2486251868" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType CustomerCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 1972803457" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deferral Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType DeferralSummarySalesCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 1041427149" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType DocumentCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 4271586908" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType GLBalCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 2813721509" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType InvoiceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 1210317888" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType OrderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 650077689" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType PageCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 2716332507" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This report also includes closing entries within the period.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType PeriodCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 433334888" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Credit Memo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType PostedCreditMemoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 4113635526" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType PostedInvoiceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 2072732303" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Return Receipt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType PostedReturnReceiptLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 1529251892" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quote</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType QuoteLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 185244259" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Amt. Deferred</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType RemAmtDefCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 762371706" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Return Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType ReturnOrderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 2531235046" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType ShipmentLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - NamedType 419226280" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amt. Deferred</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - NamedType TotAmtDefCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 1249683448" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel AcctNameCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 1737998324" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deferral Account</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DeferralAccountCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 1659592698" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DeferralNameCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 3922834132" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DeferralNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 515787215" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deferral Start Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DefStartDateCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 567180089" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DescCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 4204010505" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DocNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 2557470290" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel DocTypeCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 326179949" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel EntryNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 96660179" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel LineDescCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 3049499483" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel LineNoCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 3663131780" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel LineTypeCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 3969034492" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Periods</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel NoOfPeriodsCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - ReportLabel 2020178030" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - ReportLabel PostingDateCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - Control 267275675 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance as of:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - Control BalanceAsOfDateFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1272610670 - Control 405025560 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Combined Deferral Summary - Control NewPageperCustomer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cust. - Bal. to Date with LCY</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance on %1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - RequestPage 2516438534 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - RequestPage RequestOptionsPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Design</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Control ForNavOpenDesigner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - Control 79950944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Control PrintOnePrPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4157653602 - Control 1097104995 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Control ShowTransactions_boo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Detail Trial Balance w Currency Info</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Period: %1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 583565751 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control c_Dimension1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 2496655602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control c_Dimension2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 1858958985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 3</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control c_Dimension3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Design</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control ForNavOpenDesigner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 3818447076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include G/L Accs. That Have a Balance Only</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control PrintAllHavingBal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 447461076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include Closing Entries Within the Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control PrintClosingEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 117360204 - Control 2536010183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per G/L Acc.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control PrintOnlyOnePerPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Detail Trial Balance w Dim</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Period: %1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 583565751 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control c_Dimension1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 2496655602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control c_Dimension2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 1858958985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 3</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control c_Dimension3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Design</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control ForNavOpenDesigner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 3818447076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include G/L Accs. That Have a Balance Only</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control PrintAllHavingBal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 447461076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include Closing Entries Within the Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control PrintClosingEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 336062882 - Control 2536010183 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per G/L Acc.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control PrintOnlyOnePerPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3444612519 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No. Report w Dim</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3444612519 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3444612519 - Control 583565751 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control c_Dimension1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3444612519 - Control 2496655602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control c_Dimension2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3444612519 - Control 1858958985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension 3</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control c_Dimension3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3444612519 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Design</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control ForNavOpenDesigner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Budget Analysis</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name must be entered.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 4030203231" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel Budget</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 1902764814" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget/Project</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel BudgetProjectLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 438909893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel Page</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 2126900006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel ReportHdrLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 1733351063" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt Budget:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel TotalBudgetLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 842510392" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel TotaltLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1257257561 - ReportLabel 712835291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Budget Analysis - ReportLabel TotaltprojektkodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 3022559479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Register with Ex Doc No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Register with Ex Do - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3022559479 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Register with Ex Do - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3022559479 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Design</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Register with Ex Do - Control ForNavOpenDesigner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must select an Analysis View.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name must be entered.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text004</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 1370456556" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text005</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text008</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 3921243024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text009</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 1664139952" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text010</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 1026443335" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text011</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 2939533186" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Budget:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text012</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - NamedType 2301836569" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text013</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 422618514" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel AccountName</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 4030203231" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel Budget</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 2738103555" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel DocNo</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 1065034950" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel GLAccount</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 438909893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel Page</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 2126900006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel ReportHdrLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 2740304073" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Budget:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel TotalBudget</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 842510392" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel TotaltLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 712835291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel TotaltprojektkodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - ReportLabel 1485212386" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel VendorLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 992569052 - Control 2398714342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - Control Budget Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period RD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must select an Analysis View.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name must be entered.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text004</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 1370456556" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text005</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text008</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 3921243024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text009</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 1664139952" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text010</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 1026443335" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text011</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 2939533186" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Budget:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text012</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 2301836569" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text013</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - NamedType 4214926420" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text014</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 422618514" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel AccountName</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 4030203231" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel Budget</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 2738103555" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel DocNo</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 1065034950" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel GLAccount</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 438909893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel Page</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 2126900006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel ReportHdrLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 2740304073" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Budget:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel TotalBudget</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 842510392" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel TotaltLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 712835291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod: </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel TotaltprojektkodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - ReportLabel 1485212386" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - ReportLabel VendorLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 990408226 - Control 2398714342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - Control Budget Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 438872019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Bank Giro Type Inrikes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Inrikes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 438872019 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>#1###################################### \Progress            @2@@@@@@@@@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Inrikes - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 1638206321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Bank Giro Type Utrikes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Utrikes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1638206321 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>#1###################################### \Progress            @2@@@@@@@@@@@@@@@@@@</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Utrikes - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vend. - Bal. to Date with LCY</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance on %1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - RequestPage 2516438534 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - RequestPage RequestOptionsPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Design</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Control ForNavOpenDesigner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - Control 79950944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Page per Vendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Control PrintOnePrPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3985184671 - Control 1097104995 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Control ShowTransactions_boo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 753717333 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Comment Line FA IT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Comment Line FA IT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 616224072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer List RD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Customer List RD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 3172988713 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Asset IT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Fixed Asset IT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 404378910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analysis View Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT G/L Entry RD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 404378910 - QueryColumn 505931570 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT G/L Entry RD - QueryColumn Job_Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 404378910 - QueryColumn 487607491 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT G/L Entry RD - QueryColumn Account_Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 404378910 - QueryColumn 2570571628 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT G/L Entry RD - QueryColumn DimVal3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 4123595191 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job RD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Job RD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 3660873387 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Transaction RD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Job Transaction RD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 895166897 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost RD Dep 22</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT ProjCost RDDep 22noC trans - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 895166897 - QueryColumn 505931570 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT ProjCost RDDep 22noC trans - QueryColumn Job_Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 895166897 - QueryColumn 487607491 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT ProjCost RDDep 22noC trans - QueryColumn Account_Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 895166897 - QueryColumn 2570571628 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT ProjCost RDDep 22noC trans - QueryColumn DimVal3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 2145764303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost RD Dep 22</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Project Cost RD Dep 22 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 2145764303 - QueryColumn 505931570 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Project Cost RD Dep 22 - QueryColumn Job_Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 2145764303 - QueryColumn 487607491 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Project Cost RD Dep 22 - QueryColumn Account_Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 2145764303 - QueryColumn 2570571628 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Project Cost RD Dep 22 - QueryColumn DimVal3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Query 1403031920 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total transaction RD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Query GOT Total transaction RD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4197744860 - Control 1406711896 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3480666215">
+          <source>Change History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT ApprovalEntriesExt - Control ChangeHistory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 435986487 - Action 3115256498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2901867346">
+          <source>Cust. - Bal. to Date with LCY</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT CustomerListNet - Action Report Cust. - Bal. to Date with LCY - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1393635094 - Control 3058778987 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2583272393">
+          <source>Total Currency Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT GeneralJournalExt - Control Total Currency Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1393635094 - Control 2005755311 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2583272393">
+          <source>Specifies the total Currency Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT GeneralJournalExt - Control TotCurrAmount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1393635094 - Control 2005755311 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2583272393">
+          <source>Total Currency Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT GeneralJournalExt - Control TotCurrAmount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1594372384 - Control 3469059936 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1887905131">
+          <source>Currency Factor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT GeneralLedgerEntriesExt - Control GetCurrencyFactor - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1594372384 - Control 2943072396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1887905131">
+          <source>Has Attachments</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT GeneralLedgerEntriesExt - Control HasAttachments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3222701839 - Action 3137811845 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4265073908">
+          <source>Add Resource Capacity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT ResourceListExt - Action GOT AddResourceCapacity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2649907661 - Action 1145133979 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4194195770">
+          <source>Vend. - Bal. to Date with LCY</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT VendorListExt - Action GOT Report Vendor - Bal. to Date with LCY - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2649907661 - Control 827634018 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4194195770">
+          <source>Vendor Bank Account FactBox</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension GOT VendorListExt - Control Vendor Bank Account FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1551288034 - Field 4277134961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1468132285">
+          <source>Comment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT DimensionValueExt - Field GOT Comment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2196477518 - Field 1096568505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2825951060">
+          <source>Currency Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT GLEntryExt - Field GOT Currency Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2196477518 - Field 2283280602 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2825951060">
+          <source>Currency Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT GLEntryExt - Field GOT Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3691016078 - Field 3905494597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2818324089">
+          <source>GOT Job Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT JobExt - Field GOT Job Type - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

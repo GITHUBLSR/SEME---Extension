@@ -1,0 +1,14 @@
+{
+  "explorer.confirmDelete": false,
+  "al.assemblyProbingPaths": [
+      "./.netpackages",
+      "c:/Windows/Assembly/",
+      "d:/Microsoft Dynamics 365 Business Central/180/Server/Service/Add-ins/",
+      //"C:/Program Files/Reports ForNAV/Add-ins/ReportsForNAV"
+    ],
+    "workbench.colorTheme": "Default Dark+",
+    "[al]": {
+      "editor.defaultFormatter": "ms-dynamics-smb.al"
+    },
+    "workbench.iconTheme": "vscode-icons",
+}

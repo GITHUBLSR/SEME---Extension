@@ -1,0 +1,59 @@
+#pragma implicitwith disable
+Page 50050 "GOT WF Record Change FactBox"
+{
+    // DR-1001 190507 MAHCHI New Object
+
+    Caption = 'Change Archive';
+    DeleteAllowed = false;
+    InsertAllowed = false;
+    ModifyAllowed = false;
+    PageType = ListPart;
+    SourceTable = "Workflow Record Change Archive";
+
+    layout
+    {
+        area(content)
+        {
+            repeater(Group)
+            {
+                field("<FCaption>"; FCaption)
+                {
+                    ApplicationArea = Basic;
+                    Caption = 'Field Caption';
+                }
+                field(NewValue; Rec."New Value")
+                {
+                    ApplicationArea = Basic;
+                }
+                field(OldValue; Rec."Old Value")
+                {
+                    ApplicationArea = Basic;
+                }
+            }
+        }
+    }
+
+    actions
+    {
+    }
+
+    trigger OnAfterGetRecord()
+    begin
+        FCaption := '';
+        IF Rec."Table No." <> 0 THEN begin
+            RecRef.Open(Rec."Table No.");
+            FRef := RecRef.Field(Rec."Field No.");
+            FCaption := CopyStr(FRef.Caption(), 1, 30);
+            RecRef.Close();
+
+        end;
+    end;
+
+    var
+        RecRef: RecordRef;
+        FRef: FieldRef;
+        FCaption: Text[30];
+}
+
+#pragma implicitwith restore
+

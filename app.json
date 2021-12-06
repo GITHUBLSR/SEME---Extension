@@ -1,0 +1,47 @@
+{
+  "id": "6f0dc814-8d8e-4344-9b84-0b43d174c39c",
+  "name": "SEME Extension",
+  "publisher": "Everest",
+  "version": "18.0.0.10",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [ 
+    {
+      "id": "a53707ce-b9e1-4f4e-93be-ea3aae783cae",
+      "publisher": "SignUp Software AB",
+      "name": "ExFlow - Accounts Payable Automation",
+      "version": "18.0.21.0"
+    },
+    {
+      "id": "b830ef47-c998-4e30-bb03-52be437f36f6",
+      "publisher": "SmartApps",
+      "name": "SweBase",
+      "version": "18.1.22133.0"
+    },
+    {
+      "id": "564a1746-48c7-40aa-85f5-31c2ca64d708",
+      "publisher": "Everest", 
+      "name": "Fixed Asset and Rental", 
+      "version": "18.0.0.18"
+    }
+
+  ],
+  "features": ["TranslationFile"],
+  "screenshots": [],
+  "platform": "18.0.0.0",
+  "application": "18.0.0.0",
+  "target": "OnPrem",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 99999
+    }
+  ],
+  "showMyCode": true,
+  "runtime": "7.0"
+}
