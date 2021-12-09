@@ -70,13 +70,6 @@ Page 50002 "GOT SEME Finance Role Center"
                 Image = "Report";
                 RunObject = Report "Bank Acc. - Detail Trial Bal.";
             }
-            action(Action1100566027)
-            {
-                ApplicationArea = Basic;
-                Caption = '&Account Schedule';
-                Image = "Report";
-                RunObject = Report "Account Schedule";
-            }
             action(Budget)
             {
                 ApplicationArea = Basic;

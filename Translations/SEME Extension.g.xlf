@@ -313,11 +313,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AccountSchedule - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 316855271 - Action 2271883050 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>&amp;Account Schedule</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action1100566027 - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Page 316855271 - Action 3079450632 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>&amp;Fiscal Year Balance</source>
           <note from="Developer" annotates="general" priority="2"></note>
