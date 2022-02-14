@@ -14,28 +14,35 @@ Page 50002 "GOT SEME Finance Role Center"
                 ShowCaption = false;
                 part(ExFlowAPActivities; "Ex A/P Activities")
                 {
+                    ApplicationArea = Basic, Suite;
                 }
                 part(FinanceActivities; "GOT Finance Activities")
                 {
+                    ApplicationArea = Basic, Suite;
                 }
             }
             group("<Finance Activities>")
             {
                 part(FinancePerformance; "Finance Performance")
                 {
+                    ApplicationArea = Basic, Suite;
                 }
                 part(MyJobQueue; "My Job Queue")
                 {
+                    ApplicationArea = Basic, Suite;
                     Visible = false;
                 }
                 part(MyVendors; "My Vendors")
                 {
+                    ApplicationArea = Basic, Suite;
                 }
                 part(ReportInboxPart; "Report Inbox Part")
                 {
+                    ApplicationArea = Basic, Suite;
                 }
                 systempart(MyNotes; MyNotes)
                 {
+                    ApplicationArea = Basic, Suite;
                 }
                 part(PowerBIReportSpinnerPart; "Power BI Report Spinner Part")
                 {
@@ -51,91 +58,91 @@ Page 50002 "GOT SEME Finance Role Center"
         {
             action(AccountSchedule)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'A&ccount Schedule';
                 Image = "Report";
                 RunObject = Report "Account Schedule";
             }
             action(GLTrialBalance)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&G/L Trial Balance';
                 Image = "Report";
                 RunObject = Report "Trial Balance";
             }
             action(BankDetailTrialBalance)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&Bank Detail Trial Balance';
                 Image = "Report";
                 RunObject = Report "Bank Acc. - Detail Trial Bal.";
             }
             action(Budget)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Bu&dget';
                 Image = "Report";
                 RunObject = Report Budget;
             }
             action(TrialBalanceBudget)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Trial Bala&nce/Budget';
                 Image = "Report";
                 RunObject = Report "Trial Balance/Budget";
             }
             action(TrialBalancebyPeriod)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Trial Balance by &Period';
                 Image = "Report";
                 RunObject = Report "Trial Balance by Period";
             }
             action(FiscalYearBalance)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&Fiscal Year Balance';
                 Image = "Report";
                 RunObject = Report "Fiscal Year Balance";
             }
             action(BalanceCompPrevYear)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Balance Comp. - Prev. Y&ear';
                 Image = "Report";
                 RunObject = Report "Balance Comp. - Prev. Year";
             }
             action(ClosingTrialBalance)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&Closing Trial Balance';
                 Image = "Report";
                 RunObject = Report "Closing Trial Balance";
             }
             action(Balancesheet)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Balance sheet';
                 Image = "Report";
                 RunObject = Report "Balance sheet";
             }
             action(Incomestatement)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Income statement';
                 Image = "Report";
                 RunObject = Report "Income statement";
             }
             action(Action46)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&Fiscal Year Balance';
                 Image = "Report";
                 RunObject = Report "Fiscal Year Balance";
             }
             action(Action47)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Balance C&omp. . Prev. Year';
                 Image = "Report";
                 RunObject = Report "Balance Comp. - Prev. Year";
@@ -145,21 +152,21 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(AgedAccountsReceivable)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&Aged Accounts Receivable';
                 Image = "Report";
                 RunObject = Report "Aged Accounts Receivable";
             }
             action(AgedAccountsPayable)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Aged Accou&nts Payable';
                 Image = "Report";
                 RunObject = Report "Aged Accounts Payable";
             }
             action(ReconcileCustandVendAccs)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Reconcile Cust. and &Vend. Accs';
                 Image = "Report";
                 RunObject = Report "Reconcile Cust. and Vend. Accs";
@@ -169,42 +176,42 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(VATRegistrationNoCheck)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'VAT Reg&istration No. Check';
                 Image = "Report";
                 RunObject = Report "VAT Registration No. Check";
             }
             action(VATExceptions)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'VAT E&xceptions';
                 Image = "Report";
                 RunObject = Report "VAT Exceptions";
             }
             action(VATStatement)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'VAT State&ment';
                 Image = "Report";
                 RunObject = Report "VAT Statement";
             }
             action(VATVIESDeclarationTaxAuth)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'VAT - VI&ES Declaration Tax Auth';
                 Image = "Report";
                 RunObject = Report "VAT- VIES Declaration Tax Auth";
             }
             action(VATVIESDeclarationDisk)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'VAT - VIES Declaration Dis&k';
                 Image = "Report";
                 RunObject = Report "VAT- VIES Declaration Disk";
             }
             action(ECSalesList)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'EC &Sales List';
                 Image = "Report";
                 RunObject = Report "EC Sales List";
@@ -215,27 +222,27 @@ Page 50002 "GOT SEME Finance Role Center"
             ToolTip = 'Collect and make payments, prepare statements, and manage reminders.';
             action(ChartofAccounts)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Chart of Accounts';
                 RunObject = Page "Chart of Accounts";
             }
             action(BankAccounts)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Bank Accounts';
                 Image = BankAccount;
                 RunObject = Page "Bank Account List";
             }
             action(Customers)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Customers';
                 Image = Customer;
                 RunObject = Page "Customer List";
             }
             action(CustomersBalance)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Balance';
                 Image = Balance;
                 RunObject = Page "Customer List";
@@ -243,14 +250,14 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(Vendors)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Vendors';
                 Image = Vendor;
                 RunObject = Page "Vendor List";
             }
             action(VendorsBalance)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Balance';
                 Image = Balance;
                 RunObject = Page "Vendor List";
@@ -258,33 +265,33 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(VendorsPaymentonHold)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Payment on Hold';
                 RunObject = Page "Vendor List";
                 RunPageView = where(Blocked = filter(Payment));
             }
             action(VATStatements)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'VAT Statements';
                 RunObject = Page "VAT Statement Names";
             }
             action(PurchaseInvoices)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Purchase Invoices';
                 RunObject = Page "Purchase Invoices";
             }
             action(SalesInvoices)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales Invoices';
                 Image = Invoice;
                 RunObject = Page "Sales Invoice List";
             }
             action(CashReceiptJournals)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Cash Receipt Journals';
                 Image = Journals;
                 RunObject = Page "General Journal Batches";
@@ -293,7 +300,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(PaymentJournals)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Payment Journals';
                 Image = Journals;
                 RunObject = Page "General Journal Batches";
@@ -302,7 +309,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(GeneralJournals)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'General Journals';
                 Image = Journal;
                 RunObject = Page "General Journal Batches";
@@ -311,7 +318,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(Budgets)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Budgets';
                 RunObject = Page "G/L Budget Names";
             }
@@ -325,46 +332,46 @@ Page 50002 "GOT SEME Finance Role Center"
                 ToolTip = 'View posted invoices and credit memos, and analyze G/L registers.';
                 action(PostedSalesInvoices)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Posted Sales Invoices';
                     Image = PostedOrder;
                     RunObject = Page "Posted Sales Invoices";
                 }
                 action(PostedSalesCreditMemos)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Posted Sales Credit Memos';
                     Image = PostedOrder;
                     RunObject = Page "Posted Sales Credit Memos";
                 }
                 action(PostedPurchaseInvoices)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Posted Purchase Invoices';
                     RunObject = Page "Posted Purchase Invoices";
                 }
                 action(PostedPurchaseCreditMemos)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Posted Purchase Credit Memos';
                     RunObject = Page "Posted Purchase Credit Memos";
                 }
                 action(IssuedReminders)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Issued Reminders';
                     Image = OrderReminder;
                     RunObject = Page "Issued Reminder List";
                 }
                 action(IssuedFiChargeMemos)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Issued Fi. Charge Memos';
                     RunObject = Page "Issued Fin. Charge Memo List";
                 }
                 action(GLRegisters)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'G/L Registers';
                     Image = GLRegisters;
                     RunObject = Page "G/L Registers";
@@ -376,25 +383,25 @@ Page 50002 "GOT SEME Finance Role Center"
                 Image = FixedAssets;
                 action("Fixed Assets")
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Fixed Assets';
                     RunObject = Page "Fixed Asset List";
                 }
                 action("Main Asset")
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Main Asset';
                     RunObject = Page "GOT Main Fixed Asset List";
                 }
                 action(TenantList)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Tenant List';
                     RunObject = Page "GOT FA Rental RE Tenant List";
                 }
                 action(FixedAssetsGLJournals)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Fixed Assets G/L Journals';
                     RunObject = Page "General Journal Batches";
                     RunPageView = where("Template Type" = const(Assets),
@@ -402,20 +409,20 @@ Page 50002 "GOT SEME Finance Role Center"
                 }
                 action(FixedAssetsJournals)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Fixed Assets Journals';
                     RunObject = Page "FA Journal Batches";
                     RunPageView = where(Recurring = const(false));
                 }
                 action(FixedAssetsReclassJournals)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Fixed Assets Reclass. Journals';
                     RunObject = Page "FA Reclass. Journal Batches";
                 }
                 action("<Action3>")
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Recurring General Journals';
                     RunObject = Page "General Journal Batches";
                     RunPageView = where("Template Type" = const(General),
@@ -423,7 +430,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 }
                 action(RecurringFixedAssetJournals)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Recurring Fixed Asset Journals';
                     RunObject = Page "FA Journal Batches";
                     RunPageView = where(Recurring = const(true));
@@ -435,39 +442,39 @@ Page 50002 "GOT SEME Finance Role Center"
                 Image = Administration;
                 action(Currencies)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Currencies';
                     Image = Currency;
                     RunObject = Page Currencies;
                 }
                 action(AccountingPeriods)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Accounting Periods';
                     Image = AccountingPeriods;
                     RunObject = Page "Accounting Periods";
                 }
                 action(NumberSeries)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Number Series';
                     RunObject = Page "No. Series";
                 }
                 action(AnalysisViews)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Analysis Views';
                     RunObject = Page "Analysis View List";
                 }
                 action(AccountSchedules)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Account Schedules';
                     RunObject = Page "Account Schedule Names";
                 }
                 action(Dimensions)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Dimensions';
                     Image = Dimensions;
                     RunObject = Page Dimensions;
@@ -475,13 +482,13 @@ Page 50002 "GOT SEME Finance Role Center"
                 }
                 action(BankAccountPostingGroups)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Bank Account Posting Groups';
                     RunObject = Page "Bank Account Posting Groups";
                 }
                 action(AutomaticAcclist)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Automatic Acc list';
                     RunObject = Page "Automatic Acc. List";
                 }
@@ -491,7 +498,7 @@ Page 50002 "GOT SEME Finance Role Center"
         {
             action(SalesInvoice)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales &Invoice';
                 Image = NewSalesInvoice;
                 Promoted = false;
@@ -502,7 +509,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(SalesCreditMemo)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales Credit &Memo';
                 Image = CreditMemo;
                 Promoted = false;
@@ -513,7 +520,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(SalesFinChargeMemo)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales &Fin. Charge Memo';
                 Image = FinChargeMemo;
                 Promoted = false;
@@ -524,7 +531,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(SalesReminder)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales &Reminder';
                 Image = Reminder;
                 Promoted = false;
@@ -538,7 +545,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(PurchaseInvoice)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = '&Purchase Invoice';
                 Image = NewPurchaseInvoice;
                 Promoted = false;
@@ -557,21 +564,21 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(CashReceiptJournal)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Cash Re&ceipt Journal';
                 Image = CashReceiptJournal;
                 RunObject = Page "Cash Receipt Journal";
             }
             action(PaymentJournal)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Payment &Journal';
                 Image = PaymentJournal;
                 RunObject = Page "Payment Journal";
             }
             action(PaymentRegistration)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Payment Registration';
                 Image = Payment;
                 RunObject = Page "Payment Registration";
@@ -581,7 +588,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(PaymentReconciliationJournals)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Payment Reconciliation Journals';
                 Image = ApplyEntries;
                 Promoted = true;
@@ -591,14 +598,14 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(BankAccountReconciliations)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'B&ank Account Reconciliations';
                 Image = BankAccountRec;
                 RunObject = Page "Bank Acc. Reconciliation";
             }
             action(AdjustExchangeRates)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Adjust E&xchange Rates';
                 Ellipsis = true;
                 Image = AdjustExchangeRates;
@@ -606,7 +613,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(CalcandPostVATSettlement)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Calc. and Pos&t VAT Settlement';
                 Ellipsis = true;
                 Image = SettleOpenTransactions;
@@ -619,14 +626,14 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(AccountScheduleNames)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Account Schedule Names';
                 Image = Accounts;
                 RunObject = Page "Account Schedule Names";
             }
             action(Action1100566015)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Account Schedules';
                 Image = Account;
                 RunObject = Page "Account Schedule";
@@ -636,14 +643,14 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(Action1100566013)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Analysis &Views';
                 Image = AnalysisView;
                 RunObject = Page "Analysis View List";
             }
             action(AnalysisbyDimensions)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Analysis by &Dimensions';
                 Image = AnalysisViewDimension;
                 RunObject = Page "Analysis by Dimensions";
@@ -653,7 +660,7 @@ Page 50002 "GOT SEME Finance Role Center"
             }
             action(Navigate)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Navi&gate';
                 Image = Navigate;
                 RunObject = Page Navigate;

@@ -29,12 +29,12 @@ Report 50017 "GOT Add Resource Capacity"
             {
                 field(StartDate; StartDate)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Starting Date';
                 }
                 field(EndDate; EndDate)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Ending Date';
 
                     trigger OnValidate()
@@ -45,7 +45,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(WorkTemplateCode; WorkTemplateCode)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Work-Hour Template';
                     LookupPageID = "Work-Hour Templates";
                     TableRelation = "Work-Hour Template";
@@ -57,7 +57,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Monday; WorkTemplateRec.Monday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Monday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -69,7 +69,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Tuesday; WorkTemplateRec.Tuesday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Tuesday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -81,7 +81,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Wednesday; WorkTemplateRec.Wednesday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Wednesday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -93,7 +93,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Thursday; WorkTemplateRec.Thursday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Thursday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -105,7 +105,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Friday; WorkTemplateRec.Friday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Friday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -117,7 +117,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Saturday; WorkTemplateRec.Saturday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Saturday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -129,7 +129,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(Sunday; WorkTemplateRec.Sunday)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Sunday';
                     MaxValue = 24;
                     MinValue = 0;
@@ -141,7 +141,7 @@ Report 50017 "GOT Add Resource Capacity"
                 }
                 field(WeekTotal; WeekTotal)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Week Total';
                     DecimalPlaces = 0 : 5;
                     Editable = false;
@@ -294,7 +294,7 @@ Report 50017 "GOT Add Resource Capacity"
         Holiday: Boolean;
         LastEntry: Decimal;
         TempCapacity: Decimal;
-        NewDescription: Text[50];
+
     begin
         ResCapacityEntry.Reset();
         ResCapacityEntry.SetCurrentkey("Resource No.", Date);

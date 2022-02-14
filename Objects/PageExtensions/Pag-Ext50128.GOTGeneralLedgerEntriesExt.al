@@ -8,16 +8,16 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
         {
             field(CurrencyAmount; Rec."GOT Currency Amount")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(GetCurrencyFactor; Rec.GetCurrencyFactor())
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Currency Factor';
             }
             field(CurrencyCode; Rec."GOT Currency Code")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
         }
         //EVVM<<
@@ -25,7 +25,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
         // {
         //     field(HasAttachments; HasAttachmentPostedDoc("Document Type", "Document No."))
         //     {
-        //         ApplicationArea = Basic;
+        //         ApplicationArea = Basic, Suite;
         //         Caption = 'Has Attachments';
         //     }
         // }
@@ -34,7 +34,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
         {
             field(HasAttachments; HasAttachmentPostedDoc(Rec."Document Type", Rec."Document No."))
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Has Attachments';
             }
         }
@@ -42,7 +42,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
         {
             field(ExternalDocumentNo; Rec."External Document No.")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
         }
     }
@@ -57,7 +57,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
     //         }
     //         action("GOT ShowDocument")
     //         {
-    //             ApplicationArea = Basic;
+    //             ApplicationArea = Basic, Suite;
     //             Caption = '&Show Document';
     //             Image = Document;
     //             ShortCutKey = 'Ctrl+I';
@@ -71,7 +71,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
     //         }
     //         action("GOT AttachedFiles")
     //         {
-    //             ApplicationArea = Basic;
+    //             ApplicationArea = Basic, Suite;
     //             Caption = 'Attached Fil&es';
     //             Image = Documents;
     //             ShortCutKey = 'Ctrl+B';
@@ -87,7 +87,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
 
     var
 
-    local procedure HasAttachmentPostedDoc(DocType: Option " ",Payment,Invoice,"Credit Memo","Finance Charge Memo",Reminder,Refund; DocNo: Code[20]): Boolean
+    local procedure HasAttachmentPostedDoc(DocType: Enum "Gen. Journal Document Type"; DocNo: Code[20]): Boolean
     var
         PostedExDoc: Record "EX Posted Document";
     begin

@@ -13,7 +13,7 @@ Page 50011 "GOT Vendor Bank Acc. FactBox"
         {
             field("Code"; Rec.Code)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
 
                 trigger OnDrillDown()
                 begin
@@ -24,31 +24,31 @@ Page 50011 "GOT Vendor Bank Acc. FactBox"
             }
             field(Name; Rec.Name)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(BankAccountNo; Rec."Bank Account No.")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(CountryRegionCode; Rec."Country/Region Code")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(Iban; Rec.Iban)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(SWIFTCode; Rec."SWIFT Code")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(GiroTypeCode; Rec."PEB Giro Type Code")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
             field(BankGiroNo; Rec."PEB Bank Giro No.")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
         }
     }

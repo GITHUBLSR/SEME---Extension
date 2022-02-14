@@ -156,13 +156,8 @@ Report 50019 "GOT Combined Def. Summary G/L"
             var
                 GLEntry: Record "G/L Entry";
                 PostedDeferralLine: Record "Posted Deferral Line";
-                SalesCrMemoHeader: Record "Sales Cr.Memo Header";
-                SalesCrMemoLine: Record "Sales Cr.Memo Line";
-                SalesHeader: Record "Sales Header";
-                SalesInvoiceHeader: Record "Sales Invoice Header";
-                SalesInvoiceLine: Record "Sales Invoice Line";
-                SalesLine: Record "Sales Line";
                 ReverseAmounts: Boolean;
+                DeferralDocumentType: Enum "Deferral Document Type";
             begin
                 PreviousDeferral := WorkingDeferralNo;
                 ReverseAmounts := false;
@@ -170,19 +165,19 @@ Report 50019 "GOT Combined Def. Summary G/L"
                 LineDescription := '';
 
                 case "Deferral Doc. Type" of
-                    0:
+                    DeferralDocumentType::"G/L":
                         IF Vendor.Get(CustVendorNo) THEN begin
                             DeferralName := Vendor.Name;
                             WorkingDeferralNo := CustVendorNo;
                             DocumentTypePurchase(ReverseAmounts);
                         end;
-                    1:
+                    DeferralDocumentType::Purchase:
                         IF Customer.Get(CustVendorNo) THEN begin
                             DeferralName := Customer.Name;
                             WorkingDeferralNo := CustVendorNo;
                             DocumentTypeSales(ReverseAmounts);
                         end;
-                    2:
+                    DeferralDocumentType::Sales:
                         IF GLAccount.Get("Account No.") THEN begin
                             DeferralName := GLAccount.Name;
                             WorkingDeferralNo := GLAccount."No.";
@@ -256,12 +251,12 @@ Report 50019 "GOT Combined Def. Summary G/L"
                     Caption = 'Options';
                     field(NewPageperCustomer; PrintOnlyOnePerPage)
                     {
-                        ApplicationArea = Basic;
+                        ApplicationArea = Basic, Suite;
                         Caption = 'New Page per Customer';
                     }
                     field(BalanceAsOfDateFilter; BalanceAsOfDateFilter)
                     {
-                        ApplicationArea = Basic;
+                        ApplicationArea = Basic, Suite;
                         Caption = 'Balance as of:';
                     }
                 }
@@ -311,17 +306,16 @@ Report 50019 "GOT Combined Def. Summary G/L"
         Vendor: Record Vendor;
         PrintOnlyOnePerPage: Boolean;
         DeferralAccount: Code[20];
-        PreviousCustomer: Code[20];
+
         PreviousDeferral: Code[20];
-        WorkingCustomer: Code[20];
+
         WorkingDeferralNo: Code[20];
         BalanceAsOfDateFilter: Date;
         PostingDate: Date;
         AmtRecognized: Decimal;
         RemainingAmtDeferred: Decimal;
-        "**EV**": Integer;
         PageGroupNo: Integer;
-        PrevDefType: Integer;
+        PrevDefType: Enum "Deferral Document Type";
         AccountNoLbl: label 'Account No.';
         AmtRecognizedLbl: label 'Amt. Recognized';
         GLBalCaptionLbl: label 'Balance';
@@ -344,8 +338,8 @@ Report 50019 "GOT Combined Def. Summary G/L"
         BalanceCaptionLbl: label 'This also includes general ledger accounts that only have a balance.';
         PeriodCaptionLbl: label 'This report also includes closing entries within the period.';
         TotAmtDefCaptionLbl: label 'Total Amt. Deferred';
-        LineType: Option " ","G/L Account",Item,Resource,"Fixed Asset","Charge (Item)";
-        GLDocType: Option " ",Payment,Invoice,"Credit Memo","Finance Charge Memo",Reminder,Refund;
+        LineType: Enum "Sales Line Type";
+        GLDocType: Enum "Gen. Journal Document Type";
         CommonFilter: Text;
         CustomerFilter: Text;
         DocumentFilter: Text;
@@ -353,8 +347,8 @@ Report 50019 "GOT Combined Def. Summary G/L"
         GLFilter: Text;
         AccountName: Text[50];
         CustName: Text[50];
-        DeferralName: Text[50];
-        LineDescription: Text[50];
+        DeferralName: Text[100];
+        LineDescription: Text[100];
 
     procedure InitializeRequest(NewPrintOnlyOnePerPage: Boolean; NewBalanceAsOfDateFilter: Date; NewDocumentNoFilter: Text; NewCustomerNoFilter: Text)
     begin

@@ -3,12 +3,20 @@
   "al.assemblyProbingPaths": [
       "./.netpackages",
       "c:/Windows/Assembly/",
-      "d:/Microsoft Dynamics 365 Business Central/180/Server/Service/Add-ins/",
-      //"C:/Program Files/Reports ForNAV/Add-ins/ReportsForNAV"
+      "D:/Microsoft Dynamics 365 Business Central/190/Server/Service/Add-ins"      
     ],
-    "workbench.colorTheme": "Default Dark+",
+    "workbench.colorTheme": "Solarized Dark",
     "[al]": {
       "editor.defaultFormatter": "ms-dynamics-smb.al"
     },
     "workbench.iconTheme": "vscode-icons",
+//      "al.enableCodeAnalysis": true, 
+//           "al.codeAnalyzers": [ 
+//           "${CodeCop}","${PerTenantExtensionCop}","${UICop}"   
+//           ], 
+      //     "CRS.FileNamePattern": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al", 
+      //     "CRS.FileNamePatternExtensions": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al", 
+      //     "CRS.FileNamePatternPageCustomizations": "<ObjectNameShort>.<ObjectTypeShortPascalCase>.al", 
+      //     "CRS.OnSaveAlFileAction": "Rename", 
+  
 }

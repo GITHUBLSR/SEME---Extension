@@ -1,5 +1,5 @@
 ## --- AL gitignore ---
-## Ignores generated binary files and 
+## Ignores generated binary files and
 ## temporary files from Visual Studio and Visual Studio code
 
 ## Ignoring launch.json's -> will be created (hardcoded per extension)
@@ -20,12 +20,11 @@ rad.json
 
 **/rad.json
 launch.json
-extensionsPermissionSet.xml
-
 
 # settings.json
 # ruleset.json
-.vscode/.alcache/*.json
-.vscode/rad*
-.vscode/rad.json
-.alpackages/*.app
+/.vscode/.alcache/*.json
+/.vscode/rad*
+/.vscode/rad.json
+/.alpackages/*.app
+#/*.app

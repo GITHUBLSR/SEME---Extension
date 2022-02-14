@@ -59,7 +59,7 @@ Page 50018 "GOT Repur Role Center"
         {
             action(ItemJournal)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Item &Journal';
                 Image = Journals;
                 Promoted = true;
@@ -69,7 +69,7 @@ Page 50018 "GOT Repur Role Center"
             }
             action(PhysInventoryJournal)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Phys. Inventory Journal';
                 Image = Journal;
                 Promoted = true;
@@ -79,7 +79,7 @@ Page 50018 "GOT Repur Role Center"
             }
             action(RequisitionWorksheets)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Requisition Worksheets';
                 Image = Worksheet;
                 Promoted = true;
@@ -92,7 +92,7 @@ Page 50018 "GOT Repur Role Center"
             }
             action(Navigate)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Navi&gate';
                 Image = Navigate;
                 RunObject = Page Navigate;
@@ -103,64 +103,64 @@ Page 50018 "GOT Repur Role Center"
         {
             action(SalesOrders)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales Orders';
                 Image = "Order";
                 RunObject = Page "Sales Order List";
             }
             action(PurchaseOrders)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Purchase Orders';
                 RunObject = Page "Purchase Order List";
             }
             action(AssemblyOrders)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Assembly Orders';
                 RunObject = Page "Assembly Orders";
             }
             action(SalesInvoices)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Sales Invoices';
                 Image = Invoice;
                 RunObject = Page "Sales Invoice List";
             }
             action(PurchaseInvoices)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Purchase Invoices';
                 RunObject = Page "Purchase Invoices";
             }
             action(PostedSalesShipment)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Posted Sales Shipment';
                 RunObject = Page "Posted Sales Shipments";
             }
             action(PostedPurchaseReceipts)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Posted Purchase Receipts';
                 RunObject = Page "Posted Purchase Receipts";
             }
             action(Items)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Items';
                 Image = Item;
                 RunObject = Page "Item List";
             }
             action(ReleasedProductionOrders)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Released Production Orders';
                 RunObject = Page "Released Production Orders";
             }
             action(FinishedProductionOrders)
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
                 Caption = 'Finished Production Orders';
                 RunObject = Page "Finished Production Orders";
             }

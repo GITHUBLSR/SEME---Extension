@@ -258,13 +258,13 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
         CurrencyFactor: Decimal;
         StartBalance: Decimal;
         StartBalanceLCY: Decimal;
-        EVAK: Integer;
+
         PageGroupNo: Integer;
         BankAccBalanceCaptionLbl: label 'Balance';
         BankAccBalanceLCYCaptionLbl: label 'Balance (LCY)';
         BankAccDetailTrialBalCapLbl: label 'Bank Acc. - Detail Trial Bal.';
         ContinuedCaptionLbl: label 'Continued';
-        ExchangeFactorCaptionLbl: label 'Exchange Factor';
+
         OpenFormatCaptionLbl: label 'Open';
         CurrReportPageNoCaptionLbl: label 'Page';
         Text000: label 'Period: %1';

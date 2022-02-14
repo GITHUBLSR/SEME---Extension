@@ -8,7 +8,7 @@ PageExtension 50106 "GOT ItemCardExt" extends "Item Card"
         {
             field(Description2; Rec."Description 2")
             {
-                ApplicationArea = Basic;
+                ApplicationArea = Basic, Suite;
             }
         }
     }

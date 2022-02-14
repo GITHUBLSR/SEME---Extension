@@ -169,11 +169,11 @@ Report 50020 "GOT Project Cost/Period Dim RD"
                 {
                     field("Print To Excel"; PrintToExcel)
                     {
-                        ApplicationArea = Basic;
+                        ApplicationArea = Basic, Suite;
                     }
                     field("Budget Name"; BudgetNameFilter)
                     {
-                        ApplicationArea = Basic;
+                        ApplicationArea = Basic, Suite;
                         Caption = 'Budget Name';
                         TableRelation = "G/L Budget Name";
                     }
@@ -213,11 +213,11 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
     var
         Dim1Value: Record "Dimension Value";
-        Dim1ValueBudget: Record "Dimension Value";
+
         Dim2Value: Record "Dimension Value";
         ExcelBuffer: Record "Excel Buffer" temporary;
         GLAccount: Record "G/L Account";
-        GLBudgetEntry: Record "G/L Budget Entry";
+
         GLEntry: Record "G/L Entry";
         AnalysisViewBudgBuff: Record "GOT Analysis View Bud Buffer" temporary;
         PurchInvHeader: Record "Purch. Inv. Header";
@@ -227,24 +227,21 @@ Report 50020 "GOT Project Cost/Period Dim RD"
         ProjectCode: Code[20];
         EndDate: Date;
         StartDate: Date;
-        BudgetAmount: Decimal;
+
         BudgetProjAmt: Decimal;
-        TotalAmount: Decimal;
-        TotalBudgetAmount: Decimal;
+
         TotalBudgetProjAmt: Decimal;
         Totaltprojekt: Decimal;
         Text005: label 'Account Name';
         Text009: label 'Budget Amount';
-        Text002: label 'Budget Name must be entered.';
+
         Text013: label 'Date';
         Text006: label 'Document No.';
         Text004: label 'G/L Account No.';
         Text003: label 'Project Cost/Period';
         Text008: label 'Project Cost/Period';
         Text014: label 'Project Name';
-        Text012: label 'Total Budget:';
-        Text011: label 'Totalt: ';
-        Text010: label 'Totalt projektkod: ';
+
         Text007: label 'Vendor';
         Text001: label 'You must select an Analysis View.';
 
@@ -390,7 +387,7 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
     local procedure MakeLastSumFooter()
     var
-        j: Integer;
+
     begin
         //ExcelBuffer.NewRow;
         //ExcelBuffer.AddColumn(Text012,FALSE,'',TRUE,FALSE,FALSE,'',ExcelBuffer."Cell Type"::Text);

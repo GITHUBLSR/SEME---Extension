@@ -168,11 +168,11 @@ Report 76708 "GOT Project Cost/Period Dim"
                 {
                     field("Print To Excel"; PrintToExcel)
                     {
-                        ApplicationArea = Basic;
+                        ApplicationArea = Basic, Suite;
                     }
                     field("Budget Name"; BudgetNameFilter)
                     {
-                        ApplicationArea = Basic;
+                        ApplicationArea = Basic, Suite;
                         Caption = 'Budget Name';
                         TableRelation = "G/L Budget Name";
                     }
@@ -212,11 +212,11 @@ Report 76708 "GOT Project Cost/Period Dim"
 
     var
         Dim1Value: Record "Dimension Value";
-        Dim1ValueBudget: Record "Dimension Value";
+
         Dim2Value: Record "Dimension Value";
         ExcelBuffer: Record "Excel Buffer" temporary;
         GLAccount: Record "G/L Account";
-        GLBudgetEntry: Record "G/L Budget Entry";
+
         GLEntry: Record "G/L Entry";
         AnalysisViewBudgBuff: Record "GOT Analysis View Bud Buffer" temporary;
         PurchInvHeader: Record "Purch. Inv. Header";
@@ -234,7 +234,7 @@ Report 76708 "GOT Project Cost/Period Dim"
         Totaltprojekt: Decimal;
         Text005: label 'Account Name';
         Text009: label 'Budget Amount';
-        Text002: label 'Budget Name must be entered.';
+
         Text013: label 'Date';
         Text006: label 'Document No.';
         Text004: label 'G/L Account No.';
@@ -378,7 +378,7 @@ Report 76708 "GOT Project Cost/Period Dim"
 
     local procedure MakeLastSumFooter()
     var
-        j: Integer;
+
     begin
         ExcelBuffer.NewRow();
         ExcelBuffer.AddColumn(Text012, false, '', true, false, false, '', ExcelBuffer."cell type"::Text);

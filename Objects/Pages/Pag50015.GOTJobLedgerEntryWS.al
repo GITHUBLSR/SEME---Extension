@@ -18,7 +18,7 @@ Page 50015 "GOT Job Ledger Entry WS"
                 Caption = 'Group';
                 field(EntryNo; "Entry No.")
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                 }
             }
         }

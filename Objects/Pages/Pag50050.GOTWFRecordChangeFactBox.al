@@ -18,16 +18,16 @@ Page 50050 "GOT WF Record Change FactBox"
             {
                 field("<FCaption>"; FCaption)
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                     Caption = 'Field Caption';
                 }
                 field(NewValue; Rec."New Value")
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                 }
                 field(OldValue; Rec."Old Value")
                 {
-                    ApplicationArea = Basic;
+                    ApplicationArea = Basic, Suite;
                 }
             }
         }
