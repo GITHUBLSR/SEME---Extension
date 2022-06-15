@@ -39,6 +39,12 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table GOT Job Type - Field Description - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Codeunit 3146517276 - Method 2013316404 - NamedType 1003056107" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resoure No. length should not be more than 16.</source>
+          <target>Resoure No. length should not be more than 16.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit GOT SEME Subscriber - Method R950_OnResourceOnAfterGerRecordOnBeforeTimeSheetHeaderInsert - NamedType ResLenErrorLbl</note>
+        </trans-unit>
         <trans-unit id="Page 976773265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Activities</source>
           <target>Aktiviteter</target>
@@ -374,12 +380,6 @@
           <target>&amp;Kontouppställning</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action AccountSchedule - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 316855271 - Action 2271883050 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>&amp;Account Schedule</source>
-          <target>&amp;Kontouppställning</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page GOT SEME Finance Role Center - Action Action1100566027 - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 316855271 - Action 3079450632 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>&amp;Fiscal Year Balance</source>
@@ -854,12 +854,6 @@
           <target>Sida</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType CurrReportPageNoCaptionLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 1397046778 - NamedType 3698518510" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Exchange Factor</source>
-          <target state="needs-translation"/>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Bank Acc-Detail TrialBal.2 - NamedType ExchangeFactorCaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 1397046778 - NamedType 903051421" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open</source>
@@ -1701,12 +1695,6 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text001</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Budget Name must be entered.</source>
-          <target>Budgetnamn måste anges.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text002</note>
-        </trans-unit>
         <trans-unit id="Report 992569052 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
           <source>Project Cost/Period</source>
           <target>Projektkostnad/Period/Dim</target>
@@ -1851,12 +1839,6 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text001</note>
         </trans-unit>
-        <trans-unit id="Report 990408226 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Budget Name must be entered.</source>
-          <target>Budgetnamn måste anges.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text002</note>
-        </trans-unit>
         <trans-unit id="Report 990408226 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
           <source>Project Cost/Period</source>
           <target>Projektkostnad/Period/Dim</target>
@@ -1898,24 +1880,6 @@
           <target>Budget Amount</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text009</note>
-        </trans-unit>
-        <trans-unit id="Report 990408226 - NamedType 1664139952" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt projektkod: </source>
-          <target>Totalt projektkod: </target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text010</note>
-        </trans-unit>
-        <trans-unit id="Report 990408226 - NamedType 1026443335" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt: </source>
-          <target>Totalt: </target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text011</note>
-        </trans-unit>
-        <trans-unit id="Report 990408226 - NamedType 2939533186" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Total Budget:</source>
-          <target>Total Budget:</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text012</note>
         </trans-unit>
         <trans-unit id="Report 990408226 - NamedType 2301836569" size-unit="char" translate="yes" xml:space="preserve">
           <source>Date</source>
@@ -1994,6 +1958,30 @@
           <target>Budget Name</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - Control Budget Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 438872019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Bank Giro Type Inrikes</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Inrikes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 438872019 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>#1###################################### \Progress            @2@@@@@@@@@@@@@@@@@@</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Inrikes - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 1638206321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Bank Giro Type Utrikes</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Utrikes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1638206321 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>#1###################################### \Progress            @2@@@@@@@@@@@@@@@@@@</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT UpdateBankGiroType Utrikes - NamedType Text000</note>
         </trans-unit>
         <trans-unit id="Report 3985184671 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Vend. - Bal. to Date with LCY</source>

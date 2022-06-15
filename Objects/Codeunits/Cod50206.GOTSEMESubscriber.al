@@ -1,3 +1,6 @@
+/// <summary>
+/// DR-1611 220614 New Function: R950_OnResourceOnAfterGerRecordOnBeforeTimeSheetHeaderInsert
+/// </summary>
 codeunit 50206 "GOT SEME Subscriber"
 {
     trigger OnRun()
@@ -40,4 +43,16 @@ codeunit 50206 "GOT SEME Subscriber"
     begin
         Rec.SETRANGE(Blocked, FALSE);
     end;
+    //DR-1611<<
+    [EventSubscriber(ObjectType::Report, Report::"Create Time Sheets", 'OnResourceOnAfterGerRecordOnBeforeTimeSheetHeaderInsert', '', false, false)]
+    local procedure R950_OnResourceOnAfterGerRecordOnBeforeTimeSheetHeaderInsert(var TimeSheetHeader: Record "Time Sheet Header"; Resource: Record Resource)
+    var
+        ResLenErrorLbl: Label 'Resoure No. length should not be more than 16.';
+    begin
+        IF STRLEN(Resource."No.") > 16 THEN
+            ERROR(ResLenErrorLbl);
+
+        TimeSheetHeader."No." := Resource."No." + COPYSTR(FORMAT(DATE2DWY(TimeSheetHeader."Starting Date", 3)), 3) + FORMAT(TimeSheetHeader."Starting Date", 0, '<Week,2>');
+    end;
+    //DR-1611>>
 }
