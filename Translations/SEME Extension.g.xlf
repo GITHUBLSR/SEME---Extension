@@ -33,6 +33,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table GOT Job Type - Field Description - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Codeunit 3146517276 - Method 2013316404 - NamedType 1003056107" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resoure No. length should not be more than 16.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit GOT SEME Subscriber - Method R950_OnResourceOnAfterGerRecordOnBeforeTimeSheetHeaderInsert - NamedType ResLenErrorLbl</note>
+        </trans-unit>
         <trans-unit id="Page 976773265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Activities</source>
           <note from="Developer" annotates="general" priority="2"></note>
