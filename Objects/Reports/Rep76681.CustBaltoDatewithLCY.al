@@ -109,7 +109,7 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
                 {
                 }
                 //#9872<<
-                column(LastPostingDates; LastPostingDate)
+                column(GetReminderDate; ReminderDate)
                 {
 
                 }
@@ -227,7 +227,7 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
                       RemainingAmtLCY_dec,
                       Counter1);
                     //#9872<<
-                    LastPostingDates(CustLedgEntry3);
+                    GetReminderDate();
                     //#9872>>
                 end;
             }
@@ -446,7 +446,7 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
         Text000: label 'Balance on %1';
         CustDateFilter: Text[30];
         CustFilter: Text[250];
-        LastPostingDate: Date;
+        ReminderDate: Date;
 
 
 
@@ -523,18 +523,16 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
         end;
     end;
     //#9872<<
-    local procedure LastPostingDates(var CustLedgEntry3: Record "Cust. Ledger Entry")
+    local procedure GetReminderDate()
     var
         ReminderFinChargeEntry: Record "Reminder/Fin. Charge Entry";
-
     begin
         if CustLedgEntry3."Last Issued Reminder Level" = 0 then
             exit
         else begin
             ReminderFinChargeEntry.SetRange("Customer Entry No.", CustLedgEntry3."Entry No.");
-            if ReminderFinChargeEntry.FindLast then begin
-                LastPostingDate := ReminderFinChargeEntry."Posting Date";
-            end;
+            if ReminderFinChargeEntry.FindLast then
+                ReminderDate := ReminderFinChargeEntry."Posting Date";
         end;
     end;
     //#9872>>
