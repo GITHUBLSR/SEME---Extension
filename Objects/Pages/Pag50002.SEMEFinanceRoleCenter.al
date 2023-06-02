@@ -501,7 +501,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Sales &Invoice';
                 Image = NewSalesInvoice;
-                Promoted = false;
+                //Promoted = false;
                 //The property 'PromotedCategory' can only be set IF the property 'Promoted' is set to 'true'
                 //PromotedCategory = Process;
                 RunObject = Page "Sales Invoice";
@@ -512,7 +512,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Sales Credit &Memo';
                 Image = CreditMemo;
-                Promoted = false;
+                //Promoted = false;
                 //The property 'PromotedCategory' can only be set IF the property 'Promoted' is set to 'true'
                 //PromotedCategory = Process;
                 RunObject = Page "Sales Credit Memo";
@@ -523,7 +523,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Sales &Fin. Charge Memo';
                 Image = FinChargeMemo;
-                Promoted = false;
+                //Promoted = false;
                 //The property 'PromotedCategory' can only be set IF the property 'Promoted' is set to 'true'
                 //PromotedCategory = Process;
                 RunObject = Page "Finance Charge Memo";
@@ -534,7 +534,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Sales &Reminder';
                 Image = Reminder;
-                Promoted = false;
+                // Promoted = false;
                 //The property 'PromotedCategory' can only be set IF the property 'Promoted' is set to 'true'
                 //PromotedCategory = Process;
                 RunObject = Page Reminder;
@@ -548,7 +548,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = '&Purchase Invoice';
                 Image = NewPurchaseInvoice;
-                Promoted = false;
+                //Promoted = false;
                 //The property 'PromotedCategory' can only be set IF the property 'Promoted' is set to 'true'
                 //PromotedCategory = Process;
                 RunObject = Page "Purchase Invoice";
@@ -591,8 +591,8 @@ Page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Payment Reconciliation Journals';
                 Image = ApplyEntries;
-                Promoted = true;
-                PromotedIsBig = true;
+                //Promoted = true;
+                //PromotedIsBig = true;
                 RunObject = Page "Pmt. Reconciliation Journals";
                 RunPageMode = View;
             }
@@ -609,7 +609,7 @@ Page 50002 "GOT SEME Finance Role Center"
                 Caption = 'Adjust E&xchange Rates';
                 Ellipsis = true;
                 Image = AdjustExchangeRates;
-                RunObject = Report "Adjust Exchange Rates";
+                RunObject = Report "Exch. Rate Adjustment";
             }
             action(CalcandPostVATSettlement)
             {

@@ -5,7 +5,7 @@ pageextension 50115 "GOT DimensionValuesExt" extends "Dimension Values"
     {
         addafter("Consolidation Code")
         {
-            field(Comment; "GOT Comment")
+            field(Comment; Rec."GOT Comment")
             {
                 ApplicationArea = All;
             }

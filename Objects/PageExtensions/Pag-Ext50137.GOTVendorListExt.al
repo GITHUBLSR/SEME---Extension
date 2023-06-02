@@ -1,26 +1,29 @@
+#pragma implicitwith disable
 pageextension 50137 "GOT VendorListExt" extends "Vendor List"
 {
     layout
     {
         addafter("Balance Due (LCY)")
         {
-            field("PEB Registration No."; "PEB Registration No.")
+            field("PEB Registration No."; Rec."Registration Number")
             {
                 ApplicationArea = All;
             }
-            field("VAT Registration No."; "VAT Registration No.")
+            field("VAT Registration No."; Rec."VAT Registration No.")
             {
                 ApplicationArea = All;
             }
-            field("Predefined Purch. Code"; "Ex Predefined Purch. Code")
-            {
-                ApplicationArea = All;
-            }
-            field("Predefined Account"; "Ex Predefined Account")
-            {
-                ApplicationArea = All;
-            }
-            field("Preferred Bank Account Code"; "Preferred Bank Account Code")
+            //10241 Need to Fix  <<
+            // field("Predefined Purch. Code"; Rec."Ex Predefined Purch. Code")
+            // {
+            //     ApplicationArea = All;
+            // }
+            // field("Predefined Account"; Rec."Ex Predefined Account")
+            // {
+            //     ApplicationArea = All;
+            // }
+            //10241 Need to Fix >>
+            field("Preferred Bank Account Code"; Rec."Preferred Bank Account Code")
             {
                 ApplicationArea = All;
             }
@@ -52,3 +55,4 @@ pageextension 50137 "GOT VendorListExt" extends "Vendor List"
     }
 
 }
+#pragma implicitwith restore

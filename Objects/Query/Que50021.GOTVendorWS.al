@@ -40,7 +40,7 @@ Query 50021 "GOT Vendor WS"
             column(VAT_Registration_No; "VAT Registration No.")
             {
             }
-            column(Registration_No; "PEB Registration No.")
+            column(Registration_No; "Registration Number")
             {
             }
             column(Gen_Bus_Posting_Group; "Gen. Bus. Posting Group")
