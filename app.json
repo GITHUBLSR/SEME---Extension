@@ -2,13 +2,13 @@
   "id": "6f0dc814-8d8e-4344-9b84-0b43d174c39c",
   "name": "SEME Extension",
   "publisher": "Everest",
-  "version": "19.2.2.0",
+  "version": "19.2.3.0",
   "brief": "",
   "description": "",
   "privacyStatement": "",
   "EULA": "",
-  "help": "",
-  "url": "",
+"help": "",
+"url": "",
   "logo": "",
   "dependencies": [ 
     {
