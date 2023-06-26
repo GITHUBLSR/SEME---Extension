@@ -100,6 +100,9 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
                 column(PostingDate_CustLedgEntry3; CustLedgEntry3."Posting Date")
                 {
                 }
+                column(GetReminderDate; ReminderDate)
+                {
+                }
                 dataitem("Detailed Cust. Ledg. Entry"; "Detailed Cust. Ledg. Entry")
                 {
                     DataItemLink = "Cust. Ledger Entry No." = FIELD("Entry No."), "Posting Date" = FIELD("Date Filter");
@@ -217,6 +220,9 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
                       RemainingAmt,
                       RemainingAmtLCY_dec,
                       Counter1);
+                    //#9872<<
+                    GetReminderDate();
+                    //#9872>>
                 end;
 
             }
@@ -420,6 +426,20 @@ Report 76681 "GOT Cust. - Bal. to Date LCY"
         Text000: label 'Balance on %1';
         CustDateFilter: Text[30];
         CustFilter: Text[250];
+        ReminderDate: Date;
+
+    local procedure GetReminderDate()
+    var
+        ReminderFinChargeEntry: Record "Reminder/Fin. Charge Entry";
+    begin
+        if CustLedgEntry3."Last Issued Reminder Level" = 0 then
+            exit
+        else begin
+            ReminderFinChargeEntry.SetRange("Customer Entry No.", CustLedgEntry3."Entry No.");
+            if ReminderFinChargeEntry.FindLast then
+                ReminderDate := ReminderFinChargeEntry."Posting Date";
+        end;
+    end;
 
     local procedure OnPreSectionCustomer_Header2(var Customer: Record Customer);
     begin
