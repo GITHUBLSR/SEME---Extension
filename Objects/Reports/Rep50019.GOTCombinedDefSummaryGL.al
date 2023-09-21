@@ -164,20 +164,44 @@ Report 50019 "GOT Combined Def. Summary G/L"
 
                 LineDescription := '';
 
+                // case "Deferral Doc. Type" of
+                //     DeferralDocumentType::"G/L":
+                //         IF Vendor.Get(CustVendorNo) THEN begin
+                //             DeferralName := Vendor.Name;
+                //             WorkingDeferralNo := CustVendorNo;
+                //             DocumentTypePurchase(ReverseAmounts);
+                //         end;
+                //     DeferralDocumentType::Purchase:
+                //         IF Customer.Get(CustVendorNo) THEN begin
+                //             DeferralName := Customer.Name;
+                //             WorkingDeferralNo := CustVendorNo;
+                //             DocumentTypeSales(ReverseAmounts);
+                //         end;
+                //     DeferralDocumentType::Sales:
+                //         IF GLAccount.Get("Account No.") THEN begin
+                //             DeferralName := GLAccount.Name;
+                //             WorkingDeferralNo := GLAccount."No.";
+                //             Clear(LineType);
+                //             IF GLEntry.Get("Entry No.") THEN begin
+                //                 GLDocType := GLEntry."Document Type";
+                //                 PostingDate := GLEntry."Posting Date";
+                //             end;
+                //         end;
+                // end;
                 case "Deferral Doc. Type" of
-                    DeferralDocumentType::"G/L":
+                    DeferralDocumentType::Purchase:
                         IF Vendor.Get(CustVendorNo) THEN begin
                             DeferralName := Vendor.Name;
                             WorkingDeferralNo := CustVendorNo;
                             DocumentTypePurchase(ReverseAmounts);
                         end;
-                    DeferralDocumentType::Purchase:
+                    DeferralDocumentType::Sales:
                         IF Customer.Get(CustVendorNo) THEN begin
                             DeferralName := Customer.Name;
                             WorkingDeferralNo := CustVendorNo;
                             DocumentTypeSales(ReverseAmounts);
                         end;
-                    DeferralDocumentType::Sales:
+                    DeferralDocumentType::"G/L":
                         IF GLAccount.Get("Account No.") THEN begin
                             DeferralName := GLAccount.Name;
                             WorkingDeferralNo := GLAccount."No.";
