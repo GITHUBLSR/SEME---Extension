@@ -13,12 +13,12 @@ Query 50021 "GOT Vendor WS"
             column(Name; Name)
             {
             }
-            column(Predefined_Account; "Ex Predefined Account")
-            {
-            }
-            column(Predefined_Purch_Code; "Ex Predefined Purch. Code")
-            {
-            }
+            // column(Predefined_Account; "Ex Predefined Account")
+            // {
+            // }
+            // column(Predefined_Purch_Code; "Ex Predefined Purch. Code")
+            // {
+            // }
             column(Currency_Code; "Currency Code")
             {
             }
