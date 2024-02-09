@@ -4,7 +4,7 @@ pageextension 50138 "GOT Job Ledger Entries" extends "Job Ledger Entries"
     {
         addafter("DateTime Adjusted")
         {
-            field("Resource Group No."; "Resource Group No.")
+            field("Resource Group No."; Rec."Resource Group No.")
             {
                 ApplicationArea = All;
             }

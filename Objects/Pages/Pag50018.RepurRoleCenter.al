@@ -62,9 +62,9 @@ Page 50018 "GOT Repur Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Item &Journal';
                 Image = Journals;
-                Promoted = true;
-                PromotedCategory = Process;
-                PromotedIsBig = true;
+                // Promoted = true;
+                // PromotedCategory = Process;
+                // PromotedIsBig = true;
                 RunObject = Page "Item Journal";
             }
             action(PhysInventoryJournal)
@@ -72,9 +72,9 @@ Page 50018 "GOT Repur Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Phys. Inventory Journal';
                 Image = Journal;
-                Promoted = true;
-                PromotedCategory = Process;
-                PromotedIsBig = true;
+                // Promoted = true;
+                // PromotedCategory = Process;
+                // PromotedIsBig = true;
                 RunObject = Page "Phys. Inventory Journal";
             }
             action(RequisitionWorksheets)
@@ -82,9 +82,9 @@ Page 50018 "GOT Repur Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Requisition Worksheets';
                 Image = Worksheet;
-                Promoted = true;
-                PromotedCategory = Category4;
-                PromotedIsBig = true;
+                // Promoted = true;
+                // PromotedCategory = Category4;
+                // PromotedIsBig = true;
                 RunObject = Page "Req. Wksh. Names";
                 RunPageMode = View;
                 RunPageView = where("Template Type" = const("Req."),

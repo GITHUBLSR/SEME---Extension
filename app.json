@@ -2,7 +2,7 @@
   "id": "6f0dc814-8d8e-4344-9b84-0b43d174c39c",
   "name": "SEME Extension",
   "publisher": "Everest",
-  "version": "19.2.3.0",
+  "version": "23.0.1.1",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -13,35 +13,58 @@
   "dependencies": [ 
     {
       "id": "a53707ce-b9e1-4f4e-93be-ea3aae783cae",
-      "publisher": "SignUp Software AB",
+      "publisher": "SignUp Software AB",    
       "name": "ExFlow - Accounts Payable Automation",
       "version": "19.1.120.0"
     },
     {
       "id": "b830ef47-c998-4e30-bb03-52be437f36f6",
-      "publisher": "SmartApps",
+      "publisher": "Programekonomi Svenska AB",
       "name": "SweBase",
-      "version": "19.5.41712.0"
+      "version": "22.0.56.0"
     },
     {
       "id": "564a1746-48c7-40aa-85f5-31c2ca64d708",
       "publisher": "Everest", 
       "name": "Fixed Asset and Rental", 
       "version": "19.0.0.0"
+    },    
+    {
+      "id": "f94c6dff-0118-4c1d-a7d4-382033529ed3",
+      "publisher": "ForNAV",
+      "name": "ForNAV Language Module",
+      "version": "7.1.0.0"
+    },
+    {
+      "id": "6f0293d3-86fc-4ff8-9632-54a580be6546",
+      "publisher": "ForNAV",
+      "name": "ForNAV Core",
+      "version": "7.1.0.0"
+
+    },
+    {
+      "id": "83326d6d-11f8-49fd-981a-6f266a7c8d81",
+      "publisher": "ForNAV",
+      "name": "Customizable Report Pack",
+      "version": "7.1.0.0"
     }
 
   ],
   "features": ["TranslationFile"],
   "screenshots": [],
-  "platform": "19.0.0.0",
-  "application": "19.0.0.0",
-  "target": "OnPrem",
-  "idRanges": [
+  "platform": "23.0.0.0",
+  "application": "23.0.0.0",
+   "idRanges": [
     {
       "from": 50000,
       "to": 99999
     }
   ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true   
+  },
   "suppressWarnings": ["AA0218","AA0072","AA0215","AA0204","AA0005","AA0228","AA0074"],
-  "runtime": "8.0"
+  "runtime": "12.0"
 }

@@ -13,12 +13,12 @@ Query 50021 "GOT Vendor WS"
             column(Name; Name)
             {
             }
-            column(Predefined_Account; "Ex Predefined Account")
-            {
-            }
-            column(Predefined_Purch_Code; "Ex Predefined Purch. Code")
-            {
-            }
+            // column(Predefined_Account; "Ex Predefined Account")
+            // {
+            // }
+            // column(Predefined_Purch_Code; "Ex Predefined Purch. Code")
+            // {
+            // }
             column(Currency_Code; "Currency Code")
             {
             }
@@ -40,7 +40,7 @@ Query 50021 "GOT Vendor WS"
             column(VAT_Registration_No; "VAT Registration No.")
             {
             }
-            column(Registration_No; "PEB Registration No.")
+            column(Registration_No; "Registration Number")
             {
             }
             column(Gen_Bus_Posting_Group; "Gen. Bus. Posting Group")

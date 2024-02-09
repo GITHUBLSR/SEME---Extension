@@ -57,18 +57,6 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Control Approvals - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 976773265 - Control 4091980406 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies request for certain documents, cards, or journal lines that your approver must approve before you can proceed.</source>
-          <target>Anger begäran om vissa dokument, kort eller journalrader som din godkännare måste godkänna innan du kan fortsätta.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Control RequestsSentforApproval - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 976773265 - Control 3664314498 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies request for certain documents, cards, or journal lines that you must approve for other users before they can proceed.</source>
-          <target>Anger begäran om vissa dokument, kort eller journalrader som du måste godkänna för andra användare innan de kan fortsätta.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Finance Activities - Control RequeststoApprove - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 1045489346 - Control 739346273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Group</source>
           <target>Grupp</target>
@@ -1425,23 +1413,11 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - NamedType Text000</note>
         </trans-unit>
-        <trans-unit id="Report 4157653602 - RequestPage 2516438534 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Show transactions</source>
-          <target>Visa transaktioner</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - RequestPage RequestOptionsPage - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Report 4157653602 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Options</source>
           <target>Alternativ</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Control Options - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 4157653602 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Design</source>
-          <target>Design</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Cust. - Bal. to Date LCY - Control ForNavOpenDesigner - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 4157653602 - Control 79950944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New Page per Customer</source>
@@ -1490,12 +1466,6 @@
           <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control c_Dimension3 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 117360204 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Design</source>
-          <target>Design</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balan. w curr - Control ForNavOpenDesigner - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 117360204 - Control 3818447076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Include G/L Accs. That Have a Balance Only</source>
@@ -1551,12 +1521,6 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control c_Dimension3 - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Report 336062882 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Design</source>
-          <target>Design</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Detail Trial Balance w Dim - Control ForNavOpenDesigner - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Report 336062882 - Control 3818447076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Include G/L Accs. That Have a Balance Only</source>
           <target>Ta med konton med enbart ingående balans</target>
@@ -1604,12 +1568,6 @@
           <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control c_Dimension3 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3444612519 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Design</source>
-          <target>Design</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Document No. Report w Dim - Control ForNavOpenDesigner - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 1257257561 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>G/L Budget Analysis</source>
@@ -1670,18 +1628,6 @@
           <target>Bokförd redovisningsjournal ex ver nr</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Register with Ex Do - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3022559479 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Options</source>
-          <target>Alternativ</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Register with Ex Do - Control Options - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3022559479 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Design</source>
-          <target>Design</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT G/L Register with Ex Do - Control ForNavOpenDesigner - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 992569052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Project Cost/Period</source>
@@ -1959,6 +1905,90 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - Control Budget Name - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Report 1189551622 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period 2</source>
+          <target>Projektkostnad/Period/Dim 2</target> 
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 422618514" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Name</source>
+          <target>Kontonamn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType AccountName</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 882847961" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AnalysisViewEntry: </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType AnalysisViewHead</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 4030203231" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Amount</source>
+          <target>Budget Amount</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType Budget</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 2738103555" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <target>Verifikationsnr</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType DocNo</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 2489473796" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <target>Redovisningskontonr</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType GLAccountCap</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 438909893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source>
+          <target>Sida</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType Page</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 2126900006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <target>Projektkostnad/Period</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType ReportHdrLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 2984138987" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Project Cost/Period</source>
+          <target>Projektkostnad/Period</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType ReportName</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 2740304073" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Budget:</source>
+          <target>Total Budget:</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType TotalBudget</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 842510392" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt:</source>
+          <target>Totalt:</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType TotaltLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 712835291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod:</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType TotaltprojektkodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - NamedType 1485212386" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <target>Leverantör</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType VendorLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1189551622 - Control 2398714342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name</source>
+          <target>Budget Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - Control Budget Name - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Report 438872019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Update Bank Giro Type Inrikes</source>
           <target state="needs-translation"/>
@@ -1995,23 +2025,11 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - NamedType Text000</note>
         </trans-unit>
-        <trans-unit id="Report 3985184671 - RequestPage 2516438534 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Show transactions</source>
-          <target>Visa transaktioner</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - RequestPage RequestOptionsPage - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Report 3985184671 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Options</source>
           <target>Alternativ</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Control Options - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3985184671 - Control 1992870141 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Design</source>
-          <target>Design</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Vendor - Bal. to Date LCY - Control ForNavOpenDesigner - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 3985184671 - Control 79950944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New Page per Vendor</source>
