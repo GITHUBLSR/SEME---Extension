@@ -177,7 +177,10 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
                         StartBalanceLCY := "Net Change (LCY)";
                         SetFilter("Date Filter", DateFilter_BankAccount);
                     end;
-                CurrReport.PrintonlyIfDetail := ExcludeBalanceOnly or (StartBalance = 0);
+                //10241- Need to Fix 
+                //CurrReport.PrintonlyIfDetail := ExcludeBalanceOnly or (StartBalance = 0);
+
+                //10241- Need to Fix 
                 BankAccBalance := StartBalance;
                 BankAccBalanceLCY := StartBalanceLCY;
 

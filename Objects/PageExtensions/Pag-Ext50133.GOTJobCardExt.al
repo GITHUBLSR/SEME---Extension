@@ -5,7 +5,7 @@ pageextension 50133 "GOT JobCardExt" extends "Job Card"
     {
         addafter("Project Manager")
         {
-            field("GOT Job Type"; "GOT Job Type")
+            field("GOT Job Type"; Rec."GOT Job Type")
             {
                 ApplicationArea = All;
             }

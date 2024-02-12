@@ -1,3 +1,4 @@
+#pragma implicitwith disable
 pageextension 50130 "GOT GeneralJournalExt" extends "General Journal"
 {
     // PEB *** Begin ***
@@ -15,7 +16,7 @@ pageextension 50130 "GOT GeneralJournalExt" extends "General Journal"
             group("Total Currency Amount")
             {
                 Caption = 'Total Currency Amount';
-                field(TotCurrAmount; GetTotalAmountCurrency() + Amount - xRec.Amount)
+                field(TotCurrAmount; GetTotalAmountCurrency() + Rec.Amount - xRec.Amount)
                 {
                     ApplicationArea = All;
                     AutoFormatType = 1;
@@ -52,7 +53,7 @@ pageextension 50130 "GOT GeneralJournalExt" extends "General Journal"
         ShowTotalBalanceCurr := TempGenJnlLine.CALCSUMS(Amount);
         IF ShowTotalBalanceCurr THEN BEGIN
             TotalAmountCurr := TempGenJnlLine.Amount;
-            IF "Line No." = 0 THEN
+            IF Rec."Line No." = 0 THEN
                 TotalAmountCurr := TotalAmountCurr + xRec.Amount;
         END;
         //1150-55 <<
@@ -68,10 +69,12 @@ pageextension 50130 "GOT GeneralJournalExt" extends "General Journal"
         ShowTotalBalanceCurr := TempGenJnlLine.CALCSUMS(Amount);
         IF ShowTotalBalanceCurr THEN BEGIN
             TotalAmountCurr := TempGenJnlLine.Amount;
-            IF "Line No." = 0 THEN
+            IF Rec."Line No." = 0 THEN
                 TotalAmountCurr := TotalAmountCurr + xRec.Amount;
         END;
         //1150-55 <<
     end;
 }
+
+#pragma implicitwith restore
 

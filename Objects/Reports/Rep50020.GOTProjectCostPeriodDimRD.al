@@ -338,22 +338,21 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
     local procedure MakeExcelDataBody()
     begin
-        with "Analysis View Entry" do begin
-            ExcelBuffer.NewRow();
-            ExcelBuffer.AddColumn("Account No.", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn(GLAccount.Name, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn("Dimension 2 Value Code", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn(GLEntry."Document No.", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn(PurchInvHeader."Buy-from Vendor Name", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn(Amount, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn("Posting Date", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            //New
-            ExcelBuffer.AddColumn("Dimension 1 Value Code", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn(Dim1Value.Name, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            ExcelBuffer.AddColumn(BudgetProjAmt, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-            //
-            Totaltprojekt += Amount;
-        end;
+        ExcelBuffer.NewRow();
+        ExcelBuffer.AddColumn("Analysis View Entry"."Account No.", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn(GLAccount.Name, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn("Analysis View Entry"."Dimension 2 Value Code", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn(GLEntry."Document No.", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn(PurchInvHeader."Buy-from Vendor Name", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn("Analysis View Entry".Amount, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn("Analysis View Entry"."Posting Date", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        //New
+        ExcelBuffer.AddColumn("Analysis View Entry"."Dimension 1 Value Code", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn(Dim1Value.Name, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn(BudgetProjAmt, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        //
+        Totaltprojekt += "Analysis View Entry".Amount;
+
     end;
 
     local procedure MakeExcelDataBodyHeader()
@@ -400,7 +399,11 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
     local procedure CreateExcelBook()
     begin
-        ExcelBuffer.CreateBookAndOpenExcel('', Text003, '', '', UserId);
+        //ExcelBuffer.CreateBookAndOpenExcel('', Text003, '', '', UserId);
+        ExcelBuffer.CreateNewBook('Project Cost Period RD');
+        ExcelBuffer.WriteSheet('Project Cost/Period RD', CompanyName, UserID);
+        ExcelBuffer.CloseBook();
+        ExcelBuffer.OpenExcel();
     end;
 }
 

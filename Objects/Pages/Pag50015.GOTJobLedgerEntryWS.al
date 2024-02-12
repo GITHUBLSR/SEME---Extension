@@ -1,3 +1,4 @@
+#pragma implicitwith disable
 Page 50015 "GOT Job Ledger Entry WS"
 {
     // HELOHR New page to be used for WS.
@@ -16,7 +17,7 @@ Page 50015 "GOT Job Ledger Entry WS"
             repeater(Group)
             {
                 Caption = 'Group';
-                field(EntryNo; "Entry No.")
+                field(EntryNo; Rec."Entry No.")
                 {
                     ApplicationArea = Basic, Suite;
                 }
@@ -30,11 +31,13 @@ Page 50015 "GOT Job Ledger Entry WS"
 
     trigger OnAfterGetRecord()
     begin
-        IF not Job_rec.Get("Job No.") THEN
+        IF not Job_rec.Get(Rec."Job No.") THEN
             Clear(Job_rec);
     end;
 
     var
         Job_rec: Record Job;
 }
+
+#pragma implicitwith restore
 

@@ -1,3 +1,4 @@
+#pragma implicitwith disable
 pageextension 50136 "GOT CustomerListNet" extends "Customer List"
 {
     layout
@@ -32,23 +33,23 @@ pageextension 50136 "GOT CustomerListNet" extends "Customer List"
         }
         addafter("Sales (LCY)")
         {
-            field("Address"; "Address")
+            field("Address"; Rec."Address")
             {
                 ApplicationArea = All;
             }
-            field("Address 2"; "Address 2")
+            field("Address 2"; Rec."Address 2")
             {
                 ApplicationArea = All;
             }
-            field(City; City)
+            field(City; Rec.City)
             {
                 ApplicationArea = All;
             }
-            field("VAT Registration No."; "VAT Registration No.")
+            field("VAT Registration No."; Rec."VAT Registration No.")
             {
                 ApplicationArea = All;
             }
-            field("Document Sending Profile"; "Document Sending Profile")
+            field("Document Sending Profile"; Rec."Document Sending Profile")
             {
                 ApplicationArea = All;
             }
@@ -70,3 +71,4 @@ pageextension 50136 "GOT CustomerListNet" extends "Customer List"
     }
 
 }
+#pragma implicitwith restore
