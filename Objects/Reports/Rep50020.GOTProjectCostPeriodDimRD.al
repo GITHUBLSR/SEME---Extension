@@ -344,12 +344,18 @@ Report 50020 "GOT Project Cost/Period Dim RD"
         ExcelBuffer.AddColumn("Analysis View Entry"."Dimension 2 Value Code", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
         ExcelBuffer.AddColumn(GLEntry."Document No.", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
         ExcelBuffer.AddColumn(PurchInvHeader."Buy-from Vendor Name", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-        ExcelBuffer.AddColumn("Analysis View Entry".Amount, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        //Bug Fix BC 23<<
+        //ExcelBuffer.AddColumn("Analysis View Entry".Amount, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn("Analysis View Entry".Amount, false, '', false, false, false, '', ExcelBuffer."cell type"::Number);
+        //Bug Fix BC 23>>
         ExcelBuffer.AddColumn("Analysis View Entry"."Posting Date", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
         //New
         ExcelBuffer.AddColumn("Analysis View Entry"."Dimension 1 Value Code", false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
         ExcelBuffer.AddColumn(Dim1Value.Name, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
-        ExcelBuffer.AddColumn(BudgetProjAmt, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        //Bug Fix BC 23<<
+        //ExcelBuffer.AddColumn(BudgetProjAmt, false, '', false, false, false, '', ExcelBuffer."cell type"::Text);
+        ExcelBuffer.AddColumn(BudgetProjAmt, false, '', false, false, false, '', ExcelBuffer."cell type"::Number);
+        //Bug Fix BC 23>>
         //
         Totaltprojekt += "Analysis View Entry".Amount;
 
@@ -386,7 +392,6 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
     local procedure MakeLastSumFooter()
     var
-
     begin
         //ExcelBuffer.NewRow;
         //ExcelBuffer.AddColumn(Text012,FALSE,'',TRUE,FALSE,FALSE,'',ExcelBuffer."Cell Type"::Text);
