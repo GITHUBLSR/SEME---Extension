@@ -57,19 +57,19 @@ report 76708 "GOT Project Cost/Period Dim"
                     Clear(Dim1Value);
                     Clear(Dim2Value);
 
-                    IF GLAccount.Get("Account No.") THEN;
-                    IF GLEntry.Get("Entry No.") THEN;
-                    IF Dim1Value.Get("Analysis View"."Dimension 1 Code", "Dimension 1 Value Code") THEN;
-                    IF Dim2Value.Get("Analysis View"."Dimension 2 Code", "Dimension 1 Value Code") THEN;
+                    if GLAccount.Get("Account No.") then;
+                    if GLEntry.Get("Entry No.") then;
+                    if Dim1Value.Get("Analysis View"."Dimension 1 Code", "Dimension 1 Value Code") then;
+                    if Dim2Value.Get("Analysis View"."Dimension 2 Code", "Dimension 1 Value Code") then;
 
-                    IF COMPANYNAME = 'Stena Metall AB' THEN begin
-                        IF GLEntry."Source Code" = 'INKÖP' THEN
-                            IF PurchInvHeader.Get(GLEntry."Document No.") THEN;
+                    if COMPANYNAME = 'Stena Metall AB' then begin
+                        if GLEntry."Source Code" = 'INKÖP' then
+                            if PurchInvHeader.Get(GLEntry."Document No.") then;
                     end;
 
-                    IF COMPANYNAME = 'Stena Recycling Int AB' THEN begin
-                        IF GLEntry."Source Code" = 'PURCHASES' THEN
-                            IF PurchInvHeader.Get(GLEntry."Document No.") THEN;
+                    if COMPANYNAME = 'Stena Recycling Int AB' then begin
+                        if GLEntry."Source Code" = 'PURCHASES' then
+                            if PurchInvHeader.Get(GLEntry."Document No.") then;
                     end;
                     GetAmountFromBuffer();
                 end;
@@ -111,7 +111,7 @@ report 76708 "GOT Project Cost/Period Dim"
     begin
         Clear(BudgetProjAmt);
 
-        IF AnalysisViewBudgBuff.Get("Analysis View Entry"."Dimension 1 Value Code") THEN
+        if AnalysisViewBudgBuff.Get("Analysis View Entry"."Dimension 1 Value Code") then
             BudgetProjAmt := AnalysisViewBudgBuff.Amount;
         ProjectCode := "Analysis View Entry"."Dimension 1 Value Code";
     end;
@@ -122,9 +122,9 @@ report 76708 "GOT Project Cost/Period Dim"
         GLBudgetEntry: Record "G/L Budget Entry";
         BudgetAmount: Decimal;
     begin
-        IF BudgetNameFilter <> '' THEN begin
+        if BudgetNameFilter <> '' then begin
             GLBudgetEntry.SetRange("Budget Name", BudgetNameFilter);
-            IF GLBudgetEntry.FindFirst() THEN
+            if GLBudgetEntry.FindFirst() then
                 StartDate := GLBudgetEntry.Date;
             EndDate := CalcDate('<11M>', StartDate);
         end else begin
@@ -133,13 +133,13 @@ report 76708 "GOT Project Cost/Period Dim"
         end;
 
         DimensionValue.SetRange("Dimension Code", 'PROJEKT');
-        IF DimensionValue.FindSet() THEN begin
+        if DimensionValue.FindSet() then begin
             repeat
                 Clear(BudgetAmount);
                 GLBudgetEntry.Reset();
                 GLBudgetEntry.SetRange("Budget Dimension 1 Code", DimensionValue.Code);
                 GLBudgetEntry.SetRange(Date, StartDate, EndDate);
-                IF GLBudgetEntry.FindSet() THEN
+                if GLBudgetEntry.FindSet() then
                     repeat
                         BudgetAmount += GLBudgetEntry.Amount;
                     until GLBudgetEntry.Next() = 0;
@@ -154,7 +154,7 @@ report 76708 "GOT Project Cost/Period Dim"
     end;
 
     trigger OnInitReport()
-    Var
+    var
         DateRec: Record Date;
     begin
         if DateRec.Get(DateRec."Period Type"::Date, Today) then
@@ -172,7 +172,6 @@ report 76708 "GOT Project Cost/Period Dim"
         GLAccountCap: Label 'G/L Account No.';
         AccountName: Label 'Account Name';
         VendorLbl: Label 'Vendor';
-        ReportHdrLbl: Label 'Project Cost/Period';
         Page: Label 'Page';
         Budget: Label 'Budget Amount';
         TotaltprojektkodLbl: Label 'Totalt projektkod:';
@@ -181,12 +180,9 @@ report 76708 "GOT Project Cost/Period Dim"
         ReportName: Label 'Project Cost/Period';
         AnalysisViewHead: Label 'AnalysisViewEntry: ';
         WeekDay: Text;
-        //
-        GLBudgetEntry: Record "G/L Budget Entry";
         StartDate: Date;
         EndDate: Date;
         AnalysisViewBudgBuff: Record "GOT Analysis View Bud Buffer" temporary;
         BudgetProjAmt: Decimal;
         ProjectCode: Code[20];
-        TotalBudgetProjAmt: Decimal;
 }

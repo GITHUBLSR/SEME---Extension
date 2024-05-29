@@ -1,4 +1,4 @@
-Query 50015 "GOT Job Transaction RD"
+query 50015 "GOT Job Transaction RD"
 {
     // 1150-36 HELOHR New Query.
 

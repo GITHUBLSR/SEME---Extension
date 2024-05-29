@@ -1,4 +1,4 @@
-Table 50009 "GOT Analysis View Bud Buffer"
+table 50009 "GOT Analysis View Bud Buffer"
 {
     Caption = 'Analysis View Budget Buffer';
 

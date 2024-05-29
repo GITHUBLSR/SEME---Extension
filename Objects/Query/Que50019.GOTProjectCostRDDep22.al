@@ -1,4 +1,4 @@
-Query 50019 "GOT Project Cost RD Dep 22"
+query 50019 "GOT Project Cost RD Dep 22"
 {
     Caption = 'Project Cost RD Dep 22';
 

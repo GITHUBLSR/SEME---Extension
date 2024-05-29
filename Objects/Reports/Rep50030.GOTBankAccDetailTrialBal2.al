@@ -1,4 +1,4 @@
-Report 50030 "GOT Bank Acc-Detail TrialBal.2"
+report 50030 "GOT Bank Acc-Detail TrialBal.2"
 {
     // 1150-47 180417 SHTOMA New Report copy of standard report - 1404 "Bank Acc. - Detail Trial Bal."
     //                       Removed Fields: Document Type, Open, Remaining Amount
@@ -131,7 +131,7 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
 
                 trigger OnAfterGetRecord()
                 begin
-                    IF not PrintReversedEntries and Reversed THEN
+                    if not PrintReversedEntries and Reversed then
                         CurrReport.Skip();
                     BankAccLedgEntryExists := true;
                     BankAccBalance := BankAccBalance + Amount;
@@ -139,7 +139,7 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
 
                     //1150-47>>
                     Clear(CurrencyFactor);
-                    IF Amount <> 0 THEN
+                    if Amount <> 0 then
                         CurrencyFactor := "Amount (LCY)" / Amount;
                     //1150-47<<
                 end;
@@ -159,7 +159,7 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
 
                 trigger OnAfterGetRecord()
                 begin
-                    IF not BankAccLedgEntryExists and ((StartBalance = 0) or ExcludeBalanceOnly) THEN begin
+                    if not BankAccLedgEntryExists and ((StartBalance = 0) or ExcludeBalanceOnly) then begin
                         StartBalanceLCY := 0;
                         CurrReport.Skip();
                     end;
@@ -169,8 +169,8 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
             trigger OnAfterGetRecord()
             begin
                 StartBalance := 0;
-                IF DateFilter_BankAccount <> '' THEN
-                    IF GetRangeMin("Date Filter") <> 0D THEN begin
+                if DateFilter_BankAccount <> '' then
+                    if GetRangeMin("Date Filter") <> 0D then begin
                         SetRange("Date Filter", 0D, GetRangeMin("Date Filter") - 1);
                         CalcFields("Net Change", "Net Change (LCY)");
                         StartBalance := "Net Change";
@@ -184,7 +184,7 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
                 BankAccBalance := StartBalance;
                 BankAccBalanceLCY := StartBalanceLCY;
 
-                IF PrintOnlyOnePerPage THEN
+                if PrintOnlyOnePerPage then
                     PageGroupNo := PageGroupNo + 1;
             end;
 
@@ -263,16 +263,16 @@ Report 50030 "GOT Bank Acc-Detail TrialBal.2"
         StartBalanceLCY: Decimal;
 
         PageGroupNo: Integer;
-        BankAccBalanceCaptionLbl: label 'Balance';
-        BankAccBalanceLCYCaptionLbl: label 'Balance (LCY)';
-        BankAccDetailTrialBalCapLbl: label 'Bank Acc. - Detail Trial Bal.';
-        ContinuedCaptionLbl: label 'Continued';
+        BankAccBalanceCaptionLbl: Label 'Balance';
+        BankAccBalanceLCYCaptionLbl: Label 'Balance (LCY)';
+        BankAccDetailTrialBalCapLbl: Label 'Bank Acc. - Detail Trial Bal.';
+        ContinuedCaptionLbl: Label 'Continued';
 
-        OpenFormatCaptionLbl: label 'Open';
-        CurrReportPageNoCaptionLbl: label 'Page';
-        Text000: label 'Period: %1';
-        BankAccLedgPostingDateCaptionLbl: label 'Posting Date';
-        RepInclBankAcchavingBalLbl: label 'This report also includes bank accounts that only have balances.';
+        OpenFormatCaptionLbl: Label 'Open';
+        CurrReportPageNoCaptionLbl: Label 'Page';
+        Text000: Label 'Period: %1';
+        BankAccLedgPostingDateCaptionLbl: Label 'Posting Date';
+        RepInclBankAcchavingBalLbl: Label 'This report also includes bank accounts that only have balances.';
         BankAccFilter: Text;
         DateFilter_BankAccount: Text;
 

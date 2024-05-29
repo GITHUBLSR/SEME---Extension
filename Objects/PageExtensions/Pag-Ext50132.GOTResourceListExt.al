@@ -1,4 +1,4 @@
-PageExtension 50132 "GOT ResourceListExt" extends "Resource List"
+pageextension 50132 "GOT ResourceListExt" extends "Resource List"
 {
     layout
     {
@@ -15,7 +15,7 @@ PageExtension 50132 "GOT ResourceListExt" extends "Resource List"
                 Image = "Report";
                 //The property 'PromotedCategory' can only be set IF the property 'Promoted' is set to 'true'
                 //PromotedCategory = "Report";
-                RunObject = Report "GOT Add Resource Capacity";
+                RunObject = report "GOT Add Resource Capacity";
             }
         }
     }

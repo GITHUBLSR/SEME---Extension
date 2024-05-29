@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-Page 50011 "GOT Vendor Bank Acc. FactBox"
+page 50011 "GOT Vendor Bank Acc. FactBox"
 {
     // XIKKIH 180307 new Page
 

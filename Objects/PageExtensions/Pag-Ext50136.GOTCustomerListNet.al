@@ -5,31 +5,31 @@ pageextension 50136 "GOT CustomerListNet" extends "Customer List"
     {
         modify("Post Code")
         {
-            Visible = TRUE;
+            Visible = true;
         }
         modify("Payment Terms Code")
         {
-            Visible = TRUE;
+            Visible = true;
         }
         modify("Reminder Terms Code")
         {
-            Visible = TRUE;
+            Visible = true;
         }
         modify("Fin. Charge Terms Code")
         {
-            Visible = TRUE;
+            Visible = true;
         }
         modify("Language Code")
         {
-            Visible = TRUE;
+            Visible = true;
         }
         modify("Currency Code")
         {
-            Visible = TRUE;
+            Visible = true;
         }
         modify(Blocked)
         {
-            Visible = TRUE;
+            Visible = true;
         }
         addafter("Sales (LCY)")
         {

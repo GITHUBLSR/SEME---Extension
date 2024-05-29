@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-Page 50015 "GOT Job Ledger Entry WS"
+page 50015 "GOT Job Ledger Entry WS"
 {
     // HELOHR New page to be used for WS.
 
@@ -31,7 +31,7 @@ Page 50015 "GOT Job Ledger Entry WS"
 
     trigger OnAfterGetRecord()
     begin
-        IF not Job_rec.Get(Rec."Job No.") THEN
+        if not Job_rec.Get(Rec."Job No.") then
             Clear(Job_rec);
     end;
 

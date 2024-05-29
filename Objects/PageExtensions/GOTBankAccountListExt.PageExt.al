@@ -1,5 +1,5 @@
 
-PageExtension 50116 "GOT BankAccountListExt" extends "Bank Account List"
+pageextension 50116 "GOT BankAccountListExt" extends "Bank Account List"
 {
     layout
     {
