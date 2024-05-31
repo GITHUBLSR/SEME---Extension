@@ -1,3 +1,7 @@
+/// <summary>
+/// Page GOT SEME Finance Role Center (ID 50002).
+/// EVLSR 240529 #52884 BC24 Compilation
+/// </summary>
 page 50002 "GOT SEME Finance Role Center"
 {
     // DR-1114 190528 New Page Part Finance Activities
@@ -124,14 +128,20 @@ page 50002 "GOT SEME Finance Role Center"
                 ApplicationArea = Basic, Suite;
                 Caption = 'Balance sheet';
                 Image = "Report";
-                RunObject = report "Balance sheet";
+                //#52884<<
+                // RunObject = report "Balance sheet";
+                RunObject = report "SE Balance sheet";
+                //#52884>>
             }
             action(Incomestatement)
             {
                 ApplicationArea = Basic, Suite;
                 Caption = 'Income statement';
                 Image = "Report";
-                RunObject = report "Income statement";
+                //#52884<<
+                // RunObject = report "Income statement";
+                RunObject = report "SE Income statement";
+                //#52884>>
             }
             action(Action46)
             {
@@ -139,6 +149,7 @@ page 50002 "GOT SEME Finance Role Center"
                 Caption = '&Fiscal Year Balance';
                 Image = "Report";
                 RunObject = report "Fiscal Year Balance";
+
             }
             action(Action47)
             {
