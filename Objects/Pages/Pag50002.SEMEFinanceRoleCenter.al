@@ -501,7 +501,10 @@ page 50002 "GOT SEME Finance Role Center"
                 {
                     ApplicationArea = Basic, Suite;
                     Caption = 'Automatic Acc list';
-                    RunObject = page "Automatic Acc. List";
+                    //#52884<<
+                    // RunObject = page "Automatic Acc. List";
+                    RunObject = page "Automatic Account List";
+                    //#52884>>
                 }
             }
         }
