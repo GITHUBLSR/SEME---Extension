@@ -2,7 +2,7 @@
   "id": "6f0dc814-8d8e-4344-9b84-0b43d174c39c",
   "name": "SEME Extension",
   "publisher": "Everest",
-  "version": "24.0.0.0",
+  "version": "24.0.1.0",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -27,7 +27,7 @@
       "id": "564a1746-48c7-40aa-85f5-31c2ca64d708",
       "publisher": "Everest", 
       "name": "Fixed Asset and Rental", 
-      "version": "24.0.0.0"
+      "version": "24.0.1.0"
     },    
     {
       "id": "f94c6dff-0118-4c1d-a7d4-382033529ed3",
