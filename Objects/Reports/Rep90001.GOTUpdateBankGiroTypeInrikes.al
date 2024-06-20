@@ -1,4 +1,4 @@
-Report 90001 "GOT UpdateBankGiroType Inrikes"
+report 90001 "GOT UpdateBankGiroType Inrikes"
 {
     // HELOHR Update "Giro Type Code", Koncern.
     Caption = 'Update Bank Giro Type Inrikes';
@@ -80,6 +80,6 @@ Report 90001 "GOT UpdateBankGiroType Inrikes"
         NoOfRec: Integer;
         NoUpdated: Integer;
         Progress: Integer;
-        Text000: label '#1###################################### \Progress            @2@@@@@@@@@@@@@@@@@@';
+        Text000: Label '#1###################################### \Progress            @2@@@@@@@@@@@@@@@@@@';
 }
 

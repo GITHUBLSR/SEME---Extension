@@ -1,4 +1,4 @@
-Report 50017 "GOT Add Resource Capacity"
+report 50017 "GOT Add Resource Capacity"
 {
     // 1150-51 180518 SHTOMA New Object
 
@@ -39,7 +39,7 @@ Report 50017 "GOT Add Resource Capacity"
 
                     trigger OnValidate()
                     begin
-                        IF StartDate > EndDate THEN
+                        if StartDate > EndDate then
                             Error(Text000);
                     end;
                 }
@@ -47,7 +47,7 @@ Report 50017 "GOT Add Resource Capacity"
                 {
                     ApplicationArea = Basic, Suite;
                     Caption = 'Work-Hour Template';
-                    LookupPageID = "Work-Hour Templates";
+                    LookupPageId = "Work-Hour Templates";
                     TableRelation = "Work-Hour Template";
 
                     trigger OnValidate()
@@ -167,10 +167,10 @@ Report 50017 "GOT Add Resource Capacity"
 
     trigger OnPostReport()
     begin
-        IF ChangedDays > 1 THEN
+        if ChangedDays > 1 then
             Message(Text006, ChangedDays)
         else
-            IF ChangedDays = 1 THEN
+            if ChangedDays = 1 then
                 Message(Text007, ChangedDays)
             else
                 Message(Text008);
@@ -178,20 +178,20 @@ Report 50017 "GOT Add Resource Capacity"
 
     trigger OnPreReport()
     begin
-        IF WeekTotal <= 0 THEN
+        if WeekTotal <= 0 then
             Error(Text001);
 
-        IF StartDate = 0D THEN
+        if StartDate = 0D then
             Error(Text002);
 
-        IF EndDate = 0D THEN
+        if EndDate = 0D then
             Error(Text003);
 
-        IF not Confirm(Text004, false) THEN
+        if not Confirm(Text004, false) then
             exit;
 
-        IF CompanyInformation.Get() THEN
-            IF CompanyInformation."Base Calendar Code" <> '' THEN
+        if CompanyInformation.Get() then
+            if CompanyInformation."Base Calendar Code" <> '' then
                 //EVVM<<
                 // CalendarCustomized :=
                 //   CalendarMgmt.CustomizedChangesExist(CalChange."source type"::Company, '', '', CompanyInformation."Base Calendar Code");
@@ -211,14 +211,14 @@ Report 50017 "GOT Add Resource Capacity"
         TempDate: Date;
         WeekTotal: Decimal;
         ChangedDays: Integer;
-        Text004: label 'Do you want to change the capacity for resources?', Comment = 'Do you want to change the capacity for NO No.?';
-        Text008: label 'The capacity change was unsuccessful.';
-        Text006: label 'The capacity for %1 days was changed successfully.';
-        Text007: label 'The capacity for %1 day was changed successfully.';
-        Text000: label 'The starting date is later than the ending date.';
-        Text003: label 'You must fill in the Ending Date field.';
-        Text002: label 'You must fill in the Starting Date field.';
-        Text001: label 'You must select a work-hour template.';
+        Text004: Label 'Do you want to change the capacity for resources?', Comment = 'Do you want to change the capacity for NO No.?';
+        Text008: Label 'The capacity change was unsuccessful.';
+        Text006: Label 'The capacity for %1 days was changed successfully.';
+        Text007: Label 'The capacity for %1 day was changed successfully.';
+        Text000: Label 'The starting date is later than the ending date.';
+        Text003: Label 'You must fill in the Ending Date field.';
+        Text002: Label 'You must fill in the Starting Date field.';
+        Text001: Label 'You must select a work-hour template.';
 
     procedure SelectCapacity() Hours: Decimal
     begin
@@ -248,7 +248,7 @@ Report 50017 "GOT Add Resource Capacity"
 
     local procedure WorkTemplateCodeOnAfterValidat()
     begin
-        IF WorkTemplateRec.Get(WorkTemplateCode) THEN;
+        if WorkTemplateRec.Get(WorkTemplateCode) then;
         SumWeekTotal();
     end;
 
@@ -314,13 +314,13 @@ Report 50017 "GOT Add Resource Capacity"
             //EVVM>>                
             ResCapacityEntry.SetRange(Date, TempDate);
             TempCapacity := 0;
-            IF ResCapacityEntry.Find('-') THEN
+            if ResCapacityEntry.Find('-') then
                 repeat
                     TempCapacity := TempCapacity + ResCapacityEntry.Capacity;
                 until ResCapacityEntry.Next() = 0;
 
             ResCapacityEntry2.Reset();
-            IF ResCapacityEntry2.FindLast() THEN;
+            if ResCapacityEntry2.FindLast() then;
             LastEntry := ResCapacityEntry2."Entry No." + 1;
             ResCapacityEntry2.Reset();
             ResCapacityEntry2."Entry No." := LastEntry;
@@ -328,7 +328,7 @@ Report 50017 "GOT Add Resource Capacity"
             ResCapacityEntry2."Resource No." := Resource."No.";
             ResCapacityEntry2."Resource Group No." := Resource."Resource Group No.";
             ResCapacityEntry2.Date := TempDate;
-            IF ResCapacityEntry2.Insert(true) THEN;
+            if ResCapacityEntry2.Insert(true) then;
             ChangedDays := ChangedDays + 1;
             TempDate := TempDate + 1;
         until TempDate > EndDate;
@@ -337,7 +337,7 @@ Report 50017 "GOT Add Resource Capacity"
 
     procedure SelectCapacityIncHoliday(Holiday: Boolean) Hours: Decimal
     begin
-        IF Holiday THEN
+        if Holiday then
             exit(0)
         else
             exit(SelectCapacity());

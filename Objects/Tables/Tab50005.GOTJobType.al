@@ -4,8 +4,8 @@ table 50005 "GOT Job Type"
 
     Caption = 'Job Type';
     DataCaptionFields = "Code", Description;
-    DrillDownPageID = "GOT Finance Activities";
-    LookupPageID = "GOT Finance Activities";
+    DrillDownPageId = "GOT Finance Activities";
+    LookupPageId = "GOT Finance Activities";
 
     fields
     {

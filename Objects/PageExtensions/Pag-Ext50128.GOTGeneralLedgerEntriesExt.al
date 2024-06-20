@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entries"
+pageextension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entries"
 {
     layout
     {
@@ -91,7 +91,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
     var
         PostedExDoc: Record "EX Posted Document";
     begin
-        IF not PostedExDoc.ReadPermission() THEN
+        if not PostedExDoc.ReadPermission() then
             exit(false);
 
         PostedExDoc.Reset();
@@ -106,7 +106,7 @@ PageExtension 50128 "GOT GeneralLedgerEntriesExt" extends "General Ledger Entrie
         end;
 
         PostedExDoc.SetRange("Document No.", DocNo);
-        IF not PostedExDoc.FindFirst() THEN
+        if not PostedExDoc.FindFirst() then
             exit(false)
         else begin
             PostedExDoc.CalcFields("Has Attachments");

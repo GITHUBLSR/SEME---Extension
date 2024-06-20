@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-PageExtension 50118 "GOT ApprovalEntriesExt" extends "Approval Entries"
+pageextension 50118 "GOT ApprovalEntriesExt" extends "Approval Entries"
 {
     layout
     {
@@ -25,7 +25,7 @@ PageExtension 50118 "GOT ApprovalEntriesExt" extends "Approval Entries"
     }
 
     var
-        [InDataSet]
+
         ShowChangeHistory: Boolean;
 
     trigger OnAfterGetCurrRecord()

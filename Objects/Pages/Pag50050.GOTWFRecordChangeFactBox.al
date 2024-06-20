@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-Page 50050 "GOT WF Record Change FactBox"
+page 50050 "GOT WF Record Change FactBox"
 {
     // DR-1001 190507 MAHCHI New Object
 
@@ -40,7 +40,7 @@ Page 50050 "GOT WF Record Change FactBox"
     trigger OnAfterGetRecord()
     begin
         FCaption := '';
-        IF Rec."Table No." <> 0 THEN begin
+        if Rec."Table No." <> 0 then begin
             RecRef.Open(Rec."Table No.");
             FRef := RecRef.Field(Rec."Field No.");
             FCaption := CopyStr(FRef.Caption(), 1, 30);

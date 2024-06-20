@@ -34,7 +34,7 @@ pageextension 50137 "GOT VendorListExt" extends "Vendor List"
             {
                 ApplicationArea = All;
                 Caption = 'Vendor Bank Account FactBox';
-                SubPageLink = "Vendor No." = FIELD(UPPERLIMIT("No."));
+                SubPageLink = "Vendor No." = field(upperlimit("No."));
             }
         }
 
@@ -49,7 +49,7 @@ pageextension 50137 "GOT VendorListExt" extends "Vendor List"
                 ApplicationArea = All;
                 Caption = 'Vend. - Bal. to Date with LCY';
                 Image = Report;
-                RunObject = Report "GOT Vendor - Bal. to Date LCY";
+                RunObject = report "GOT Vendor - Bal. to Date LCY";
             }
         }
     }

@@ -1,4 +1,4 @@
-Query 50020 "GOT G/L Entry RD"
+query 50020 "GOT G/L Entry RD"
 {
     Caption = 'Analysis View Source';
 

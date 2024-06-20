@@ -1,4 +1,4 @@
-Query 50017 "GOT Customer List RD"
+query 50017 "GOT Customer List RD"
 {
     // 1150-36 HELOHR New Query.
 

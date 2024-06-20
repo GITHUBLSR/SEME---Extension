@@ -1393,11 +1393,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Page</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 2126900006" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType ReportHdrLbl</note>
-        </trans-unit>
         <trans-unit id="Report 992569052 - NamedType 2984138987" size-unit="char" translate="yes" xml:space="preserve">
           <source>Project Cost/Period</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1437,11 +1432,6 @@
           <source>You must select an Analysis View.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text001</note>
-        </trans-unit>
-        <trans-unit id="Report 990408226 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text003</note>
         </trans-unit>
         <trans-unit id="Report 990408226 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
           <source>G/L Account No.</source>

@@ -1,4 +1,4 @@
-Query 50024 "GOT Comment Line FA IT"
+query 50024 "GOT Comment Line FA IT"
 {
     // DR-1131 HELOHR New Query to use with Query 50023, filter on tbl "Fixed Asset".
 

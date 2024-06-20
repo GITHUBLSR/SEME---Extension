@@ -1,5 +1,5 @@
 #pragma warning disable AA0005, AA0008, AA0018, AA0021, AA0072, AA0137, AA0201, AA0204, AA0206, AA0218, AA0228, AL0254, AL0424, AS0011, AW0006 // ForNAV settings
-Report 76711 "GOT Document No. Report w Dim"
+report 76711 "GOT Document No. Report w Dim"
 {
     Caption = 'Document No. Report w Dim';
     UsageCategory = Administration;
@@ -19,7 +19,7 @@ Report 76711 "GOT Document No. Report w Dim"
             {
                 IncludeCaption = false;
             }
-            column(ReportForNavPageNo; Format(ReportForNav.PagePlaceHolder))
+            column(ReportForNavPageNo; Format(ReportForNav.PagePlaceHolder()))
             {
                 IncludeCaption = false;
             }
@@ -190,7 +190,7 @@ Report 76711 "GOT Document No. Report w Dim"
     trigger OnInitReport()
     begin
         ;
-        ReportsForNavInit;
+        ReportsForNavInit();
     end;
 
     trigger OnPostReport()
@@ -201,7 +201,7 @@ Report 76711 "GOT Document No. Report w Dim"
     begin
         GLEntryFilter := "G/L Entry".GetFilters();
         ;
-        ReportsForNavPre;
+        ReportsForNavPre();
     end;
 
     var
@@ -232,8 +232,8 @@ Report 76711 "GOT Document No. Report w Dim"
         ReportForNavInitialized: Boolean;
         ReportForNavShowOutput: Boolean;
 
-        ReportForNavG_LEntryBuffer: Array[1] of Decimal;
-        ReportForNavG_LEntryTotals: Array[1] of Decimal;
+        ReportForNavG_LEntryBuffer: array[1] of Decimal;
+        ReportForNavG_LEntryTotals: array[1] of Decimal;
 
     local procedure ReportsForNavInit()
     var
@@ -259,7 +259,7 @@ Report 76711 "GOT Document No. Report w Dim"
 
     local procedure ReportForNavInit(jsonObject: JsonObject)
     begin
-        ReportForNav.Init(jsonObject, CurrReport.ObjectId);
+        ReportForNav.Init(jsonObject, CurrReport.ObjectId());
     end;
 
     local procedure ReportForNavWriteDataItem(dataItemId: Text; rec: Variant): Text

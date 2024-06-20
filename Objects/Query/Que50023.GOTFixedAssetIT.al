@@ -1,4 +1,4 @@
-Query 50023 "GOT Fixed Asset IT"
+query 50023 "GOT Fixed Asset IT"
 {
     // DR-1131 HELOHR New Quary, FA Class Code=FILTER(IT) on Fixed Asset.
 

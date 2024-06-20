@@ -51,11 +51,11 @@ pageextension 50130 "GOT GeneralJournalExt" extends "General Journal"
         //1150-55 >>
         TempGenJnlLine.COPYFILTERS(Rec);
         ShowTotalBalanceCurr := TempGenJnlLine.CALCSUMS(Amount);
-        IF ShowTotalBalanceCurr THEN BEGIN
+        if ShowTotalBalanceCurr then begin
             TotalAmountCurr := TempGenJnlLine.Amount;
-            IF Rec."Line No." = 0 THEN
+            if Rec."Line No." = 0 then
                 TotalAmountCurr := TotalAmountCurr + xRec.Amount;
-        END;
+        end;
         //1150-55 <<
     end;
 
@@ -67,11 +67,11 @@ pageextension 50130 "GOT GeneralJournalExt" extends "General Journal"
         //1150-55 >>
         TempGenJnlLine.COPYFILTERS(Rec);
         ShowTotalBalanceCurr := TempGenJnlLine.CALCSUMS(Amount);
-        IF ShowTotalBalanceCurr THEN BEGIN
+        if ShowTotalBalanceCurr then begin
             TotalAmountCurr := TempGenJnlLine.Amount;
-            IF Rec."Line No." = 0 THEN
+            if Rec."Line No." = 0 then
                 TotalAmountCurr := TotalAmountCurr + xRec.Amount;
-        END;
+        end;
         //1150-55 <<
     end;
 }

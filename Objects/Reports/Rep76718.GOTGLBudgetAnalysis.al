@@ -1,4 +1,4 @@
-Report 76718 "GOT G/L Budget Analysis"
+report 76718 "GOT G/L Budget Analysis"
 {
     // 1150-44 180417 SHTOMA New Report
     DefaultLayout = RDLC;
@@ -65,13 +65,13 @@ Report 76718 "GOT G/L Budget Analysis"
                 Clear(GLAccount);
                 Clear(Dim1ValueBudget);
 
-                IF GLAccount.Get("G/L Account No.") THEN;
-                IF Dim1ValueBudget.Get('AVDELNINGAR', "Global Dimension 1 Code") THEN;
+                if GLAccount.Get("G/L Account No.") then;
+                if Dim1ValueBudget.Get('AVDELNINGAR', "Global Dimension 1 Code") then;
             end;
 
             trigger OnPreDataItem()
             begin
-                IF "G/L Budget Entry".GetFilter("Budget Name") = '' THEN
+                if "G/L Budget Entry".GetFilter("Budget Name") = '' then
                     Error(Text001);
             end;
         }
@@ -104,6 +104,6 @@ Report 76718 "GOT G/L Budget Analysis"
     var
         Dim1ValueBudget: Record "Dimension Value";
         GLAccount: Record "G/L Account";
-        Text001: label 'Budget Name must be entered.';
+        Text001: Label 'Budget Name must be entered.';
 }
 

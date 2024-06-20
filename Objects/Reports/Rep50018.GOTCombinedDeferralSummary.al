@@ -1,4 +1,4 @@
-Report 50018 "GOT Combined Deferral Summary"
+report 50018 "GOT Combined Deferral Summary"
 {
     // 1150-53 180607 SHTOMA New Report
     DefaultLayout = RDLC;
@@ -188,23 +188,23 @@ Report 50018 "GOT Combined Deferral Summary"
                 // end;
                 case "Deferral Doc. Type" of
                     DeferralDocType::Purchase:
-                        IF Vendor.Get(CustVendorNo) THEN begin
+                        if Vendor.Get(CustVendorNo) then begin
                             DeferralName := Vendor.Name;
                             WorkingDeferralNo := CustVendorNo;
                             DocumentTypePurchase(ReverseAmounts);
                         end;
                     DeferralDocType::Sales:
-                        IF Customer.Get(CustVendorNo) THEN begin
+                        if Customer.Get(CustVendorNo) then begin
                             DeferralName := Customer.Name;
                             WorkingDeferralNo := CustVendorNo;
                             DocumentTypeSales(ReverseAmounts);
                         end;
                     DeferralDocType::"G/L":
-                        IF GLAccount.Get("Account No.") THEN begin
+                        if GLAccount.Get("Account No.") then begin
                             DeferralName := GLAccount.Name;
                             WorkingDeferralNo := GLAccount."No.";
                             Clear(LineType);
-                            IF GLEntry.Get("Entry No.") THEN begin
+                            if GLEntry.Get("Entry No.") then begin
                                 GLDocType := GLEntry."Document Type";
                                 PostingDate := GLEntry."Posting Date";
                             end;
@@ -212,8 +212,8 @@ Report 50018 "GOT Combined Deferral Summary"
                         end;
                 end;
 
-                IF PrintOnlyOnePerPage THEN begin
-                    IF (PreviousDeferral <> WorkingDeferralNo) or ((PreviousDeferral = WorkingDeferralNo) and (PrevDefType <> "Deferral Doc. Type")) THEN
+                if PrintOnlyOnePerPage then begin
+                    if (PreviousDeferral <> WorkingDeferralNo) or ((PreviousDeferral = WorkingDeferralNo) and (PrevDefType <> "Deferral Doc. Type")) then
                         UpdatePageGroup();
                 end;
 
@@ -226,17 +226,17 @@ Report 50018 "GOT Combined Deferral Summary"
                 PostedDeferralLine.SetRange("Document Type", "Document Type");
                 PostedDeferralLine.SetRange("Document No.", "Document No.");
                 PostedDeferralLine.SetRange("Line No.", "Line No.");
-                IF PostedDeferralLine.Find('-') THEN
+                if PostedDeferralLine.Find('-') then
                     repeat
                         DeferralAccount := PostedDeferralLine."Deferral Account";
-                        IF PostedDeferralLine."Posting Date" <= BalanceAsOfDateFilter THEN
+                        if PostedDeferralLine."Posting Date" <= BalanceAsOfDateFilter then
                             AmtRecognized := AmtRecognized + PostedDeferralLine."Amount (LCY)"
                         else
                             RemainingAmtDeferred := RemainingAmtDeferred + PostedDeferralLine."Amount (LCY)";
                     until (PostedDeferralLine.Next() = 0);
 
                 DocumentTypeString := ReturnSalesDocTypeString("Document Type");
-                IF ReverseAmounts THEN begin
+                if ReverseAmounts then begin
                     AmtRecognized := -AmtRecognized;
                     RemainingAmtDeferred := -RemainingAmtDeferred;
                     "Amount to Defer (LCY)" := -"Amount to Defer (LCY)";
@@ -244,7 +244,7 @@ Report 50018 "GOT Combined Deferral Summary"
 
                 PrevDefType := "Deferral Doc. Type";
 
-                IF PostingDate > BalanceAsOfDateFilter THEN
+                if PostingDate > BalanceAsOfDateFilter then
                     CurrReport.Skip();
             end;
 
@@ -288,7 +288,7 @@ Report 50018 "GOT Combined Deferral Summary"
 
         trigger OnOpenPage()
         begin
-            IF BalanceAsOfDateFilter = 0D THEN
+            if BalanceAsOfDateFilter = 0D then
                 BalanceAsOfDateFilter := WorkDate();
         end;
     }
@@ -334,28 +334,28 @@ Report 50018 "GOT Combined Deferral Summary"
 
         PageGroupNo: Integer;
         PrevDefType: Enum "Deferral Document Type";
-        AccountNoLbl: label 'Account No.';
-        AmtRecognizedLbl: label 'Amt. Recognized';
-        GLBalCaptionLbl: label 'Balance';
-        BalanceAsOfDateCaptionLbl: label 'Balance as of: ';
-        BlanketOrderLbl: label 'Blanket Order';
-        CreditMemoLbl: label 'Credit Memo';
-        CustomerCaptionLbl: label 'Customer:';
-        DeferralSummarySalesCaptionLbl: label 'Deferral Summary';
-        DocumentCaptionLbl: label 'Document:';
-        InvoiceLbl: label 'Invoice';
-        OrderLbl: label 'Order';
-        PageCaptionLbl: label 'Page';
-        PostedCreditMemoLbl: label 'Posted Credit Memo';
-        PostedInvoiceLbl: label 'Posted Invoice';
-        PostedReturnReceiptLbl: label 'Posted Return Receipt';
-        QuoteLbl: label 'Quote';
-        RemAmtDefCaptionLbl: label 'Remaining Amt. Deferred';
-        ReturnOrderLbl: label 'Return Order';
-        ShipmentLbl: label 'Shipment';
-        BalanceCaptionLbl: label 'This also includes general ledger accounts that only have a balance.';
-        PeriodCaptionLbl: label 'This report also includes closing entries within the period.';
-        TotAmtDefCaptionLbl: label 'Total Amt. Deferred';
+        AccountNoLbl: Label 'Account No.';
+        AmtRecognizedLbl: Label 'Amt. Recognized';
+        GLBalCaptionLbl: Label 'Balance';
+        BalanceAsOfDateCaptionLbl: Label 'Balance as of: ';
+        BlanketOrderLbl: Label 'Blanket Order';
+        CreditMemoLbl: Label 'Credit Memo';
+        CustomerCaptionLbl: Label 'Customer:';
+        DeferralSummarySalesCaptionLbl: Label 'Deferral Summary';
+        DocumentCaptionLbl: Label 'Document:';
+        InvoiceLbl: Label 'Invoice';
+        OrderLbl: Label 'Order';
+        PageCaptionLbl: Label 'Page';
+        PostedCreditMemoLbl: Label 'Posted Credit Memo';
+        PostedInvoiceLbl: Label 'Posted Invoice';
+        PostedReturnReceiptLbl: Label 'Posted Return Receipt';
+        QuoteLbl: Label 'Quote';
+        RemAmtDefCaptionLbl: Label 'Remaining Amt. Deferred';
+        ReturnOrderLbl: Label 'Return Order';
+        ShipmentLbl: Label 'Shipment';
+        BalanceCaptionLbl: Label 'This also includes general ledger accounts that only have a balance.';
+        PeriodCaptionLbl: Label 'This report also includes closing entries within the period.';
+        TotAmtDefCaptionLbl: Label 'Total Amt. Deferred';
         LineType: Enum "Sales Line Type";
         GLDocType: Enum "Gen. Journal Document Type";
         CommonFilter: Text;
@@ -415,25 +415,25 @@ Report 50018 "GOT Combined Deferral Summary"
     begin
         case "Posted Deferral Header"."Document Type" of
             7: // Posted Invoice
-                IF SalesInvoiceLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") THEN begin
+                if SalesInvoiceLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") then begin
                     LineDescription := SalesInvoiceLine.Description;
                     LineType := SalesInvoiceLine.Type;
-                    IF SalesInvoiceHeader.Get("Posted Deferral Header"."Document No.") THEN
+                    if SalesInvoiceHeader.Get("Posted Deferral Header"."Document No.") then
                         PostingDate := SalesInvoiceHeader."Posting Date";
                 end;
             8: // Posted Credit Memo
-                IF SalesCrMemoLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") THEN begin
+                if SalesCrMemoLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") then begin
                     LineDescription := SalesCrMemoLine.Description;
                     LineType := SalesCrMemoLine.Type;
-                    IF SalesCrMemoHeader.Get("Posted Deferral Header"."Document No.") THEN
+                    if SalesCrMemoHeader.Get("Posted Deferral Header"."Document No.") then
                         PostingDate := SalesCrMemoHeader."Posting Date";
                     ReverseAmounts := true;
                 end;
             9: // Posted Return Receipt
-                IF SalesLine.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") THEN begin
+                if SalesLine.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") then begin
                     LineDescription := SalesLine.Description;
                     LineType := SalesLine.Type;
-                    IF SalesHeader.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.") THEN
+                    if SalesHeader.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.") then
                         PostingDate := SalesHeader."Posting Date";
                     ReverseAmounts := true;
                 end;
@@ -451,25 +451,25 @@ Report 50018 "GOT Combined Deferral Summary"
     begin
         case "Posted Deferral Header"."Document Type" of
             7: // Posted Invoice
-                IF PurchInvLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") THEN begin
+                if PurchInvLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") then begin
                     LineDescription := PurchInvLine.Description;
                     LineType := PurchInvLine.Type;
-                    IF PurchInvHeader.Get("Posted Deferral Header"."Document No.") THEN
+                    if PurchInvHeader.Get("Posted Deferral Header"."Document No.") then
                         PostingDate := PurchInvHeader."Posting Date";
                 end;
             8: // Posted Credit Memo
-                IF PurchCrMemoLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") THEN begin
+                if PurchCrMemoLine.Get("Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") then begin
                     LineDescription := PurchCrMemoLine.Description;
                     LineType := PurchCrMemoLine.Type;
-                    IF PurchCrMemoHdr.Get("Posted Deferral Header"."Document No.") THEN
+                    if PurchCrMemoHdr.Get("Posted Deferral Header"."Document No.") then
                         PostingDate := PurchCrMemoHdr."Posting Date";
                     ReverseAmounts := true;
                 end;
             9: // Posted Return Receipt
-                IF PurchaseLine.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") THEN begin
+                if PurchaseLine.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.", "Posted Deferral Header"."Line No.") then begin
                     LineDescription := PurchaseLine.Description;
                     LineType := PurchaseLine.Type;
-                    IF PurchaseHeader.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.") THEN
+                    if PurchaseHeader.Get("Posted Deferral Header"."Document Type", "Posted Deferral Header"."Document No.") then
                         PostingDate := PurchaseHeader."Posting Date";
                     ReverseAmounts := true;
                 end;
@@ -479,11 +479,11 @@ Report 50018 "GOT Combined Deferral Summary"
     local procedure UpdatePageGroup()
     begin
         PostedDeferralHeaderPage.Reset();
-        IF "Posted Deferral Header"."Deferral Doc. Type" = "Posted Deferral Header"."deferral doc. type"::"G/L" THEN
+        if "Posted Deferral Header"."Deferral Doc. Type" = "Posted Deferral Header"."deferral doc. type"::"G/L" then
             PostedDeferralHeaderPage.SetRange("Account No.", "Posted Deferral Header"."Account No.")
         else
             PostedDeferralHeaderPage.SetRange(CustVendorNo, "Posted Deferral Header".CustVendorNo);
-        IF PostedDeferralHeaderPage.FindFirst() THEN
+        if PostedDeferralHeaderPage.FindFirst() then
             PageGroupNo := PageGroupNo + 1;
     end;
 }
