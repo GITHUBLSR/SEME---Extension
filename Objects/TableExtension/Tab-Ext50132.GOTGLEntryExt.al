@@ -19,8 +19,8 @@ tableextension 50132 "GOT GLEntryExt" extends "G/L Entry"
 
     procedure GetCurrencyFactor(): Decimal
     begin
-        IF "GOT Currency Amount" <> 0 THEN
-            EXIT(ROUND(Amount / "GOT Currency Amount"));
+        if "GOT Currency Amount" <> 0 then
+            exit(ROUND(Amount / "GOT Currency Amount"));
     end;
 }
 

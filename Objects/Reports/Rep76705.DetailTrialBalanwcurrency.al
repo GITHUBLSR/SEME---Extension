@@ -1,5 +1,5 @@
 #pragma warning disable AA0005, AA0008, AA0018, AA0021, AA0072, AA0137, AA0201, AA0204, AA0206, AA0218, AA0228, AL0254, AL0424, AS0011, AW0006 // ForNAV settings
-Report 76705 "GOT Detail Trial Balan. w curr"
+report 76705 "GOT Detail Trial Balan. w curr"
 {
     Caption = 'Detail Trial Balance w Currency Info';
     UsageCategory = Administration;
@@ -25,7 +25,7 @@ Report 76705 "GOT Detail Trial Balan. w curr"
             column(COMPANYNAME; COMPANYNAME)
             {
             }
-            column(ReportForNavPageNo; Format(ReportForNav.PagePlaceHolder))
+            column(ReportForNavPageNo; Format(ReportForNav.PagePlaceHolder()))
             {
             }
             column(STRSUBSTNO_Text000_GLDateFilter; StrSubstNo(Text000, GLDateFilter))
@@ -72,7 +72,7 @@ Report 76705 "GOT Detail Trial Balan. w curr"
                 }
                 dataitem("G/L Entry"; "G/L Entry")
                 {
-                    DataItemLink = "G/L Account No." = FIELD("No."), "Posting Date" = FIELD("Date Filter"), "Global Dimension 1 Code" = FIELD("Global Dimension 1 Filter"), "Global Dimension 2 Code" = FIELD("Global Dimension 2 Filter"), "Business Unit Code" = FIELD("Business Unit Filter");
+                    DataItemLink = "G/L Account No." = field("No."), "Posting Date" = field("Date Filter"), "Global Dimension 1 Code" = field("Global Dimension 1 Filter"), "Global Dimension 2 Code" = field("Global Dimension 2 Filter"), "Business Unit Code" = field("Business Unit Filter");
                     DataItemLinkReference = "G/L Account";
                     DataItemTableView = sorting("G/L Account No.", "Posting Date");
                     RequestFilterFields = "Transaction No.";
@@ -287,7 +287,7 @@ Report 76705 "GOT Detail Trial Balan. w curr"
     trigger OnInitReport()
     begin
         ;
-        ReportsForNavInit;
+        ReportsForNavInit();
 
     end;
 
@@ -301,7 +301,7 @@ Report 76705 "GOT Detail Trial Balan. w curr"
         GLFilter := "G/L Account".GetFilters;
         GLDateFilter := "G/L Account".GetFilter("Date Filter");
         ;
-        ReportsForNavPre;
+        ReportsForNavPre();
     end;
 
     var
@@ -321,7 +321,7 @@ Report 76705 "GOT Detail Trial Balan. w curr"
         GLBalance: Decimal;
         StartBalance: Decimal;
 
-        Text000: label 'Period: %1';
+        Text000: Label 'Period: %1';
         GLDateFilter: Text[30];
         GLFilter: Text[250];
 
@@ -444,7 +444,7 @@ Report 76705 "GOT Detail Trial Balan. w curr"
 
     local procedure ReportForNavInit(jsonObject: JsonObject)
     begin
-        ReportForNav.Init(jsonObject, CurrReport.ObjectId);
+        ReportForNav.Init(jsonObject, CurrReport.ObjectId());
     end;
 
     local procedure ReportForNavWriteDataItem(dataItemId: Text; rec: Variant): Text

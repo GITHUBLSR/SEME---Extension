@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-Page 50005 "GOT Finance Activities"
+page 50005 "GOT Finance Activities"
 {
     // DR-1001 190508 New Page
 
@@ -40,7 +40,7 @@ Page 50005 "GOT Finance Activities"
     trigger OnOpenPage()
     begin
         Rec.Reset();
-        IF not Rec.Get() THEN begin
+        if not Rec.Get() then begin
             Rec.Init();
             Rec.Insert();
         end;

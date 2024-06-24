@@ -1,4 +1,4 @@
-Query 50022 "GOT ProjCost RDDep 22noC trans"
+query 50022 "GOT ProjCost RDDep 22noC trans"
 {
     // DR-852 180905 HELOHR Add filter on G/L Entry to remove C-transactions. Description=FILTER(Avslut av resultatkonton)
 

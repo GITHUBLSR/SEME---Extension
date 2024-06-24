@@ -1,4 +1,4 @@
-Report 50093 "GOT Update Rounding"
+report 50093 "GOT Update Rounding"
 {
     DefaultLayout = RDLC;
     RDLCLayout = './Layouts/Update Rounding.rdl';

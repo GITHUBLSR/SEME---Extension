@@ -1,4 +1,4 @@
-Query 50021 "GOT Vendor WS"
+query 50021 "GOT Vendor WS"
 {
     // 1150-33 180621 HELOHR New query.
 

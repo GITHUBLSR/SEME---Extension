@@ -1,5 +1,5 @@
 #pragma warning disable AA0005, AA0008, AA0018, AA0021, AA0072, AA0137, AA0201, AA0204, AA0206, AA0218, AA0228, AL0254, AL0424, AS0011, AW0006 // ForNAV settings
-Report 50015 "GOT G/L Register with Ex Do"
+report 50015 "GOT G/L Register with Ex Do"
 {
     Caption = 'G/L Register with Ex Doc No';
     UsageCategory = Administration;
@@ -19,7 +19,7 @@ Report 50015 "GOT G/L Register with Ex Do"
             column(UserId; UserId)
             {
             }
-            column(CurrReport_PAGENO; Format(ReportForNav.PagePlaceHolder))
+            column(CurrReport_PAGENO; Format(ReportForNav.PagePlaceHolder()))
             {
             }
             column(COMPANYNAME; COMPANYNAME)
@@ -119,7 +119,7 @@ Report 50015 "GOT G/L Register with Ex Do"
     trigger OnInitReport()
     begin
         ;
-        ReportsForNavInit;
+        ReportsForNavInit();
 
     end;
 
@@ -131,7 +131,7 @@ Report 50015 "GOT G/L Register with Ex Do"
     begin
         GLRegFilter := "G/L Register".GetFilters;
         ;
-        ReportsForNavPre;
+        ReportsForNavPre();
     end;
 
     var
@@ -159,10 +159,10 @@ Report 50015 "GOT G/L Register with Ex Do"
         ReportForNavInitialized: Boolean;
         ReportForNavShowOutput: Boolean;
 
-        ReportForNavG_LRegisterBuffer: Array[1] of Decimal;
-        ReportForNavG_LRegisterTotals: Array[1] of Decimal;
-        ReportForNavG_LEntryBuffer: Array[1] of Decimal;
-        ReportForNavG_LEntryTotals: Array[1] of Decimal;
+        ReportForNavG_LRegisterBuffer: array[1] of Decimal;
+        ReportForNavG_LRegisterTotals: array[1] of Decimal;
+        ReportForNavG_LEntryBuffer: array[1] of Decimal;
+        ReportForNavG_LEntryTotals: array[1] of Decimal;
 
     local procedure ReportsForNavInit()
     var
@@ -188,7 +188,7 @@ Report 50015 "GOT G/L Register with Ex Do"
 
     local procedure ReportForNavInit(jsonObject: JsonObject)
     begin
-        ReportForNav.Init(jsonObject, CurrReport.ObjectId);
+        ReportForNav.Init(jsonObject, CurrReport.ObjectId());
     end;
 
     local procedure ReportForNavWriteDataItem(dataItemId: Text; rec: Variant): Text

@@ -1,4 +1,4 @@
-Query 50018 "GOT Total transaction RD"
+query 50018 "GOT Total transaction RD"
 {
     // 1150-36 HELOHR New Query.
 

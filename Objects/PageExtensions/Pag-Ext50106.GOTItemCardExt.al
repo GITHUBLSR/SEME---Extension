@@ -1,5 +1,5 @@
 #pragma implicitwith disable
-PageExtension 50106 "GOT ItemCardExt" extends "Item Card"
+pageextension 50106 "GOT ItemCardExt" extends "Item Card"
 {
     layout
     {

@@ -1,7 +1,7 @@
 /// <summary>
 /// EVSC 42754 240317 BugFIX
 /// </summary>
-Report 50020 "GOT Project Cost/Period Dim RD"
+report 50020 "GOT Project Cost/Period Dim RD"
 {
     // DR-842 181108 HELOHR Copy of report 76708.
     //                      Adjust execl to R&D.
@@ -103,28 +103,28 @@ Report 50020 "GOT Project Cost/Period Dim RD"
                     Clear(Dim1Value);
                     Clear(Dim2Value);
 
-                    IF GLEntry.Get("Entry No.") THEN;
-                    IF GLAccount.Get("Account No.") THEN;
-                    IF Dim1Value.Get("Analysis View"."Dimension 1 Code", "Dimension 1 Value Code") THEN;
-                    IF Dim2Value.Get("Analysis View"."Dimension 2 Code", "Dimension 1 Value Code") THEN;
+                    if GLEntry.Get("Entry No.") then;
+                    if GLAccount.Get("Account No.") then;
+                    if Dim1Value.Get("Analysis View"."Dimension 1 Code", "Dimension 1 Value Code") then;
+                    if Dim2Value.Get("Analysis View"."Dimension 2 Code", "Dimension 1 Value Code") then;
 
-                    IF COMPANYNAME = 'Stena Metall AB' THEN begin
-                        IF GLEntry."Source Code" = 'INKÖP' THEN begin
-                            IF PurchInvHeader.Get(GLEntry."Document No.") THEN;
+                    if COMPANYNAME = 'Stena Metall AB' then begin
+                        if GLEntry."Source Code" = 'INKÖP' then begin
+                            if PurchInvHeader.Get(GLEntry."Document No.") then;
                         end;
                     end;
-                    IF COMPANYNAME = 'Stena Recycling Int AB' THEN begin
-                        IF GLEntry."Source Code" = 'PURCHASES' THEN begin
-                            IF PurchInvHeader.Get(GLEntry."Document No.") THEN;
+                    if COMPANYNAME = 'Stena Recycling Int AB' then begin
+                        if GLEntry."Source Code" = 'PURCHASES' then begin
+                            if PurchInvHeader.Get(GLEntry."Document No.") then;
                         end;
                     end;
 
                     GetAmountFromBuffer();
 
-                    IF PrintToExcel THEN begin
-                        IF Dim1ValueCode = '' THEN
+                    if PrintToExcel then begin
+                        if Dim1ValueCode = '' then
                             MakeExcelDataBodyHeader();
-                        IF Dim1ValueCode = "Dimension 1 Value Code" THEN
+                        if Dim1ValueCode = "Dimension 1 Value Code" then
                             MakeExcelDataBody()
                         else begin
                             MakeExcelDataBodyFooter();
@@ -205,7 +205,7 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
     trigger OnPostReport()
     begin
-        IF PrintToExcel THEN
+        if PrintToExcel then
             CreateExcelBook();
     end;
 
@@ -235,28 +235,27 @@ Report 50020 "GOT Project Cost/Period Dim RD"
 
         TotalBudgetProjAmt: Decimal;
         Totaltprojekt: Decimal;
-        Text005: label 'Account Name';
-        Text009: label 'Budget Amount';
+        Text005: Label 'Account Name';
+        Text009: Label 'Budget Amount';
 
-        Text013: label 'Date';
-        Text006: label 'Document No.';
-        Text004: label 'G/L Account No.';
-        Text003: label 'Project Cost/Period';
-        Text008: label 'Project Cost/Period';
-        Text014: label 'Project Name';
+        Text013: Label 'Date';
+        Text006: Label 'Document No.';
+        Text004: Label 'G/L Account No.';
+        Text008: Label 'Project Cost/Period';
+        Text014: Label 'Project Name';
 
-        Text007: label 'Vendor';
-        Text001: label 'You must select an Analysis View.';
+        Text007: Label 'Vendor';
+        Text001: Label 'You must select an Analysis View.';
 
     local procedure ChkDimOnAnalysisView()
     var
         AnalysisView: Record "Analysis View";
     begin
-        IF "Analysis View".GetFilter(Code) = '' THEN
+        if "Analysis View".GetFilter(Code) = '' then
             Error(Text001);
 
         AnalysisView.SetFilter(Code, "Analysis View".GetFilter(Code));
-        IF AnalysisView.FindFirst() THEN begin
+        if AnalysisView.FindFirst() then begin
             AnalysisView.TestField("Dimension 1 Code", 'PROJEKT');
             AnalysisView.TestField("Dimension 2 Code", 'AVDELNINGAR');
         end;
@@ -268,9 +267,9 @@ Report 50020 "GOT Project Cost/Period Dim RD"
         DimensionValue: Record "Dimension Value";
         BudgetAmount: Decimal;
     begin
-        IF BudgetNameFilter <> '' THEN begin
+        if BudgetNameFilter <> '' then begin
             GLBudgetEntry.SetRange("Budget Name", BudgetNameFilter);
-            IF GLBudgetEntry.FindFirst() THEN
+            if GLBudgetEntry.FindFirst() then
                 StartDate := GLBudgetEntry.Date;
             EndDate := CalcDate('<11M>', StartDate);
         end else begin
@@ -279,13 +278,13 @@ Report 50020 "GOT Project Cost/Period Dim RD"
         end;
 
         DimensionValue.SetRange("Dimension Code", 'PROJEKT');
-        IF DimensionValue.FindSet() THEN begin
+        if DimensionValue.FindSet() then begin
             repeat
                 Clear(BudgetAmount);
                 GLBudgetEntry.Reset();
                 GLBudgetEntry.SetRange("Budget Dimension 1 Code", DimensionValue.Code);
                 GLBudgetEntry.SetRange(Date, StartDate, EndDate);
-                IF GLBudgetEntry.FindSet() THEN
+                if GLBudgetEntry.FindSet() then
                     repeat
                         BudgetAmount += GLBudgetEntry.Amount;
                     until GLBudgetEntry.Next() = 0;
@@ -303,10 +302,10 @@ Report 50020 "GOT Project Cost/Period Dim RD"
     begin
         Clear(BudgetProjAmt);
 
-        IF AnalysisViewBudgBuff.Get("Analysis View Entry"."Dimension 1 Value Code") THEN
+        if AnalysisViewBudgBuff.Get("Analysis View Entry"."Dimension 1 Value Code") then
             BudgetProjAmt := AnalysisViewBudgBuff.Amount;
 
-        IF ProjectCode <> "Analysis View Entry"."Dimension 1 Value Code" THEN
+        if ProjectCode <> "Analysis View Entry"."Dimension 1 Value Code" then
             TotalBudgetProjAmt += BudgetProjAmt;
 
         ProjectCode := "Analysis View Entry"."Dimension 1 Value Code";
