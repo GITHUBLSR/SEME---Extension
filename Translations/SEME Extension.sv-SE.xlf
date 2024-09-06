@@ -63,6 +63,24 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Ledger Entry WS - Control Group - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 1833739708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Types</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1833739708 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Code field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1833739708 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Control Description - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 3797991469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Role Center</source>
           <target>Rollcenter</target>
@@ -1635,137 +1653,71 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
-          <source>You must select an Analysis View.</source>
-          <target>You must select an Analysis View.</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text001</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <target>Projektkostnad/Period/Dim</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text003</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
-          <source>G/L Account No.</source>
-          <target>Redovisningskontonr</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text004</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 1370456556" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 422618514" size-unit="char" translate="yes" xml:space="preserve">
           <source>Account Name</source>
-          <target>Kontonamn</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text005</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType AccountName</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Document No.</source>
-          <target>Verifikationsnr</target>
+        <trans-unit id="Report 992569052 - NamedType 882847961" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AnalysisViewEntry: </source>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text006</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType AnalysisViewHead</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Vendor</source>
-          <target>Leverantör</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text007</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <target>Projektkostnad/Period</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text008</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 3921243024" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 4030203231" size-unit="char" translate="yes" xml:space="preserve">
           <source>Budget Amount</source>
-          <target>Budget Amount</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text009</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Budget</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 1664139952" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt projektkod: </source>
-          <target>Totalt projektkod: </target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text010</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 1026443335" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt: </source>
-          <target>Totalt: </target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text011</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 2939533186" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Total Budget:</source>
-          <target>Total Budget:</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text012</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - NamedType 2301836569" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Date</source>
-          <target>Datum</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Text013</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 422618514" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Account Name</source>
-          <target>Kontonamn</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel AccountName</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 4030203231" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Budget Amount</source>
-          <target>Budget Amount</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel Budget</note>
-        </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 2738103555" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 2738103555" size-unit="char" translate="yes" xml:space="preserve">
           <source>Document No.</source>
-          <target>Verifikationsnr</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel DocNo</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType DocNo</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 1065034950" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 2489473796" size-unit="char" translate="yes" xml:space="preserve">
           <source>G/L Account No.</source>
-          <target>Redovisningskontonr</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel GLAccount</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType GLAccountCap</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 438909893" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 438909893" size-unit="char" translate="yes" xml:space="preserve">
           <source>Page</source>
-          <target>Sida</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel Page</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType Page</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 2126900006" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 2984138987" size-unit="char" translate="yes" xml:space="preserve">
           <source>Project Cost/Period</source>
-          <target>Projektkostnad/Period</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel ReportHdrLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType ReportName</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 2740304073" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 2740304073" size-unit="char" translate="yes" xml:space="preserve">
           <source>Total Budget:</source>
-          <target>Total Budget:</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel TotalBudget</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType TotalBudget</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 842510392" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt: </source>
-          <target>Totalt: </target>
+        <trans-unit id="Report 992569052 - NamedType 842510392" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt:</source>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel TotaltLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType TotaltLbl</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 712835291" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt projektkod: </source>
-          <target>Totalt projektkod: </target>
+        <trans-unit id="Report 992569052 - NamedType 712835291" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Totalt projektkod:</source>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel TotaltprojektkodLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType TotaltprojektkodLbl</note>
         </trans-unit>
-        <trans-unit id="Report 992569052 - ReportLabel 1485212386" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Report 992569052 - NamedType 1485212386" size-unit="char" translate="yes" xml:space="preserve">
           <source>Vendor</source>
-          <target>Leverantör</target>
+          <target state="needs-translation"/>
           <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - ReportLabel VendorLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim - NamedType VendorLbl</note>
         </trans-unit>
         <trans-unit id="Report 992569052 - Control 2398714342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Budget Name</source>
@@ -1784,12 +1736,6 @@
           <target>You must select an Analysis View.</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text001</note>
-        </trans-unit>
-        <trans-unit id="Report 990408226 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <target>Projektkostnad/Period/Dim</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - NamedType Text003</note>
         </trans-unit>
         <trans-unit id="Report 990408226 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
           <source>G/L Account No.</source>
@@ -1904,90 +1850,6 @@
           <target>Budget Name</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim RD - Control Budget Name - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period 2</source>
-          <target>Projektkostnad/Period/Dim 2</target> 
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 422618514" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Account Name</source>
-          <target>Kontonamn</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType AccountName</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 882847961" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AnalysisViewEntry: </source>
-          <target state="needs-translation"/>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType AnalysisViewHead</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 4030203231" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Budget Amount</source>
-          <target>Budget Amount</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType Budget</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 2738103555" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Document No.</source>
-          <target>Verifikationsnr</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType DocNo</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 2489473796" size-unit="char" translate="yes" xml:space="preserve">
-          <source>G/L Account No.</source>
-          <target>Redovisningskontonr</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType GLAccountCap</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 438909893" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Page</source>
-          <target>Sida</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType Page</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 2126900006" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <target>Projektkostnad/Period</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType ReportHdrLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 2984138987" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Project Cost/Period</source>
-          <target>Projektkostnad/Period</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType ReportName</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 2740304073" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Total Budget:</source>
-          <target>Total Budget:</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType TotalBudget</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 842510392" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt:</source>
-          <target>Totalt:</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType TotaltLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 712835291" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totalt projektkod:</source>
-          <target state="needs-translation"/>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType TotaltprojektkodLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - NamedType 1485212386" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Vendor</source>
-          <target>Leverantör</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - NamedType VendorLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 1189551622 - Control 2398714342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Budget Name</source>
-          <target>Budget Name</target>
-          <note from="Developer" annotates="general" priority="2"/>
-          <note from="Xliff Generator" annotates="general" priority="3">Report GOT Project Cost/Period Dim2 - Control Budget Name - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 438872019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Update Bank Giro Type Inrikes</source>
@@ -2230,7 +2092,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT GLEntryExt - Field GOT Currency Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 3691016078 - Field 3905494597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2818324089">
-          <source>GOT Job Type</source>
+          <source>Job Type</source>
           <target>Projekttyp</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT JobExt - Field GOT Job Type - Property Caption</note>
