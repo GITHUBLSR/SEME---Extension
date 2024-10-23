@@ -53,6 +53,21 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Ledger Entry WS - Control Group - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 1833739708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Types</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1833739708 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Code field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1833739708 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Control Description - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 3797991469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Role Center</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1819,7 +1834,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT GLEntryExt - Field GOT Currency Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 3691016078 - Field 3905494597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2818324089">
-          <source>GOT Job Type</source>
+          <source>Job Type</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT JobExt - Field GOT Job Type - Property Caption</note>
         </trans-unit>
