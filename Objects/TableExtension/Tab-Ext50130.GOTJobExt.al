@@ -5,7 +5,7 @@ tableextension 50130 "GOT JobExt" extends Job
     {
         field(50003; "GOT Job Type"; Code[20])
         {
-            Caption = 'GOT Job Type';
+            Caption = 'Job Type';
             TableRelation = "GOT Job Type";
         }
     }

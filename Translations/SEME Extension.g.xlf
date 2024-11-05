@@ -53,6 +53,21 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Ledger Entry WS - Control Group - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 1833739708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Types</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1833739708 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Code field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1833739708 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page GOT Job Types - Control Description - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 3797991469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Role Center</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -567,6 +582,96 @@
           <source>Field Caption</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page GOT WF Record Change FactBox - Control &lt;FCaption&gt; - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Detail Trial Balance w Dim 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 2349887162" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType ExtendedDimensionsLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 3577258736" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType FilterCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 1353144301" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLAmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 4271586908" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Balance</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLBalCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 2222278674" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLCreditAmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 2731154389" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLDateCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 1543268799" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Debit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLDebitAmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 3228822227" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLDescriptionCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 1214289099" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLDocumentNoCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 1864807182" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType GLEntryNoCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 3337055126" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Detail Trial Balance with Ledger Entry Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType ReportCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 4034585108" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType SourceNameLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - NamedType 3020527185" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - NamedType VendorNameCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - Control 2299648635 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies by which global dimension data is shown. Global dimensions are the dimensions that you analyze most frequently. Two global dimensions, typically for the company's most important activities, are available on all cards, documents, reports, and lists.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - Control Dim1Filter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - Control 371363430 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies by which global dimension data is shown. Global dimensions are the dimensions that you analyze most frequently. Two global dimensions, typically for the company's most important activities, are available on all cards, documents, reports, and lists.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - Control Dim2Filter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1144923515 - Control 2417176205 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies by which dimension data is shown.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Dtl. Trial Bal. with LedEntDim - Control Dim3Filter - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Report 979874677 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Add Resource Capacity</source>
@@ -1729,7 +1834,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT GLEntryExt - Field GOT Currency Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 3691016078 - Field 3905494597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2818324089">
-          <source>GOT Job Type</source>
+          <source>Job Type</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension GOT JobExt - Field GOT Job Type - Property Caption</note>
         </trans-unit>
