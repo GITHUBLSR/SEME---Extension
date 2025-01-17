@@ -2,7 +2,7 @@
   "id": "6f0dc814-8d8e-4344-9b84-0b43d174c39c",
   "name": "SEME Extension",
   "publisher": "Everest",
-  "version": "24.0.1.0",
+  "version": "24.0.1.10",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -15,19 +15,19 @@
       "id": "a53707ce-b9e1-4f4e-93be-ea3aae783cae",
       "publisher": "SignUp Software AB",    
       "name": "ExFlow - Accounts Payable Automation",
-      "version": "23.1.282.13"
+      "version": "23.2.34.20"
     },
     {
       "id": "b830ef47-c998-4e30-bb03-52be437f36f6",
       "publisher": "Programekonomi Svenska AB",
       "name": "SweBase",
-      "version": "23.11.143.0"
+      "version": "23.14.156.4"  
     },
     {
       "id": "564a1746-48c7-40aa-85f5-31c2ca64d708",
       "publisher": "Everest", 
       "name": "Fixed Asset and Rental", 
-      "version": "24.0.1.0"
+      "version": "24.0.0.0"
     },    
     {
       "id": "f94c6dff-0118-4c1d-a7d4-382033529ed3",
