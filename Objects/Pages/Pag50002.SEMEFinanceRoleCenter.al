@@ -48,10 +48,16 @@ page 50002 "GOT SEME Finance Role Center"
                 {
                     ApplicationArea = Basic, Suite;
                 }
-                part(PowerBIReportSpinnerPart; "Power BI Report Spinner Part")
+                //BC26<<
+                // part(PowerBIReportSpinnerPart; "Power BI Report Spinner Part")
+                // {
+                //     ApplicationArea = Basic, Suite;
+                // }
+                part(PowerBIEmbeddedReportPart; "Power BI Embedded Report Part")
                 {
                     ApplicationArea = Basic, Suite;
                 }
+                //BC26>>
             }
         }
     }
