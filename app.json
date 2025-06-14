@@ -58,7 +58,13 @@
       "id": "639580c8-7356-11ed-a1eb-0242ac120002",
       "publisher": "Microsoft",
       "name": "Automatic Account Codes",
-      "version": "24.0.16410.18040"
+      "version": "26.0.30643.32695"
+    },
+        {
+      "id": "ea130081-c669-460f-a5f4-5dde14f03131",
+      "publisher": "Microsoft",
+      "name": "Statistical Accounts",
+      "version": "26.0.30643.32695"
     }
 
   ],
